@@ -1,0 +1,72 @@
+/* Hallmark · tokens for start.css · theme: coral (deal: manual) · fonts self-hosted from fonts/ · v2.0.0 */
+
+/* Hanken Grotesk (SIL Open Font License 1.1, fonts/OFL.txt): variable Schrift 100 bis 900, Datei unverändert */
+@font-face {
+  font-family: "Hanken Grotesk";
+  src: url("fonts/HankenGrotesk-wght.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --color-paper: oklch(97% 0.006 55); --color-paper-2: oklch(94.5% 0.007 55); --color-paper-3: oklch(91.5% 0.009 55);
+  --color-ink: oklch(21% 0.012 38); --color-ink-2: oklch(29% 0.013 40); --color-muted: oklch(47% 0.013 45);
+  --color-rule: oklch(87% 0.009 55); --color-rule-2: oklch(81% 0.011 55);
+  --color-accent: oklch(74% 0.125 30); --color-accent-ink: oklch(21% 0.012 38); --color-accent-2: oklch(54% 0.165 29); --color-focus: oklch(54% 0.17 30);
+  --color-cotton: oklch(98.8% 0.0045 80); --color-desk: oklch(94.3% 0.008 64); --color-print: oklch(23% 0.012 38);
+  --color-board: oklch(22% 0.011 40); --color-board-type: oklch(96.5% 0.006 70); --color-paid: oklch(55.5% 0.15 33);
+  --shade: 32% 0.03 50; --lit: 100% 0.005 80; --deep: 7% 0.01 40;
+  --font-display: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif; --font-body: var(--font-display);
+  --radius-card: 8px; --radius-input: 6px; --radius-pill: 999px; --radius-stock: 8px; --rule-hair: 1px;
+  --shadow-card: 0 1px 2px oklch(20% 0.01 35 / 0.05);
+  --edge-stock: inset 0 1px 0 oklch(var(--lit) / 0.9), inset 0 -1px 0 oklch(var(--shade) / 0.07), 0 0 0 0.5px oklch(var(--shade) / 0.22), 0 1px 0 oklch(var(--shade) / 0.12);
+  --cast-stock: 6px 5px 10px -6px oklch(var(--shade) / 0.3); --cast-stock-lift: 12px 10px 18px -8px oklch(var(--shade) / 0.3);
+  --press-groove: inset 1px 1.5px 2px oklch(var(--shade) / 0.16), inset -1px -1px 0 oklch(var(--lit) / 0.9), 0 0 0 0.5px oklch(var(--shade) / 0.2);
+  --tracking-display: -0.03em; --display-weight: 600;
+
+  /* page additions, same material: the board's own ink steps, a cast for stock laid on the board, the window's cast */
+  --color-board-muted: oklch(80% 0.009 65); --color-board-rule: oklch(33% 0.011 42); --color-board-rule-2: oklch(45% 0.012 45);
+  --cast-board: 10px 9px 18px -8px oklch(var(--deep) / 0.55);
+  --edge-tab: inset 0 1px 0 oklch(var(--lit) / 0.9), 0 -0.5px 0 0.5px oklch(var(--shade) / 0.16);
+  --radius-groove: 12px; --radius-groove-in: 10px; --radius-inner: 4px;
+  --cast-window: 14px 12px 22px -12px oklch(var(--shade) / 0.42), 3px 3px 6px -3px oklch(var(--shade) / 0.25);
+  /* the app's own dark chrome, behind a capture narrower than its frame */
+  --color-app: oklch(24.5% 0.004 330);
+  /* brand: the logo's blue and red (site.css .wordmark), deepened to read on light paper; silver becomes ink */
+  --color-brand-vault: oklch(46% 0.15 252); --color-brand-pdf: oklch(55% 0.215 28);
+  /* for the other pages (design.md, unused on the start page): status in light diagrams and tables, search hits, form fields */
+  --color-ok: oklch(46% 0.12 150); --color-ok-soft: oklch(95% 0.03 150);
+  --color-warn: oklch(50% 0.11 70); --color-warn-soft: oklch(95% 0.045 90);
+  --color-bad: oklch(50% 0.17 27); --color-bad-soft: oklch(95% 0.022 27);
+  --color-hit: oklch(89% 0.13 95); --color-vault-soft: oklch(94.5% 0.025 250);
+  /* the app's own dark scheme (version 1.5, measured in the captures), for drawn program windows on the other pages */
+  --color-app-panel: oklch(27.4% 0.007 286); --color-app-card: oklch(31.9% 0.007 286); --color-app-line: oklch(37% 0.008 286);
+  --color-app-text: oklch(97.1% 0.003 286); --color-app-muted: oklch(72.8% 0.01 286);
+  --color-app-blue: oklch(62.4% 0.206 255); --color-app-blue-soft: oklch(35.4% 0.044 253);
+  --color-app-ok: oklch(76.5% 0.166 152); --color-app-warn: oklch(80.9% 0.138 85); --color-app-bad: oklch(71.9% 0.143 18);
+
+  /* shared scale (layout.md § 2, at 1440 x 900) */
+  --text-display: clamp(3rem, 5.84vw, 5.25rem);
+  --text-display-s: clamp(2.5rem, 4.17vw, 3.75rem);
+  --text-section: clamp(2.25rem, 3.62vw, 3.25rem);
+  --text-title: clamp(1.3125rem, 1.74vw, 1.5625rem);
+  --text-lead: clamp(1.1875rem, 1.46vw, 1.3125rem);
+  --text-md: 1.0625rem;
+  --text-sm: 0.9375rem;
+  --text-price: clamp(5rem, 10.4vw, 9.375rem);
+
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px;
+  --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --section-gap-s: clamp(4.5rem, 8.34vw, 7.5rem);
+  --section-gap: clamp(5rem, 10vw, 9rem);
+  --section-gap-l: clamp(5.5rem, 12.23vw, 11rem);
+
+  --container: 1440px; --gutter: clamp(1rem, 4.45vw, 4rem); --gap-columns: clamp(1rem, 2.23vw, 2rem);
+  --nav-h: 4.5rem;
+
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+}

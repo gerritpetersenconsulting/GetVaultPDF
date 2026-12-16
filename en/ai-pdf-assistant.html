@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI assistant for PDFs, on your PC or your own network | GetVaultPDF</title>
+<meta name="description" content="Ask questions about PDFs, summarize contracts, have forms and tables filled in. The AI of GetVaultPDF runs on your PC or on your own network, and fixed checks verify the values.">
+<meta property="og:title" content="AI assistant for PDFs, on your PC or your own network | GetVaultPDF">
+<meta property="og:description" content="Ask questions about PDFs, summarize contracts, have forms and tables filled in. The AI of GetVaultPDF runs on your PC or on your own network, and fixed checks verify the values.">
+<link rel="canonical" href="https://gerritpetersenconsulting.github.io/GetVaultPDF/en/ai-pdf-assistant.html">
+<link rel="alternate" hreflang="de" href="https://gerritpetersenconsulting.github.io/GetVaultPDF/pdf-ki-assistent.html">
+<link rel="alternate" hreflang="en" href="https://gerritpetersenconsulting.github.io/GetVaultPDF/en/ai-pdf-assistant.html">
+<link rel="alternate" hreflang="x-default" href="https://gerritpetersenconsulting.github.io/GetVaultPDF/en/ai-pdf-assistant.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GetVaultPDF">
+<meta property="og:url" content="https://gerritpetersenconsulting.github.io/GetVaultPDF/en/ai-pdf-assistant.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:image" content="https://gerritpetersenconsulting.github.io/GetVaultPDF/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GetVaultPDF: AI for documents no one else may see. PDF editor for Windows, AI on your PC.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="max-image-preview:large">
+<meta name="theme-color" content="#F0EBE7">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Person",
+   "@id": "https://gerritpetersenconsulting.github.io/GetVaultPDF/#publisher",
+   "name": "Gerrit Petersen",
+   "url": "https://gerritpetersenconsulting.github.io/GetVaultPDF/"
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://gerritpetersenconsulting.github.io/GetVaultPDF/#website",
+   "url": "https://gerritpetersenconsulting.github.io/GetVaultPDF/",
+   "name": "GetVaultPDF",
+   "inLanguage": [
+    "de",
+    "en"
+   ],
+   "publisher": {
+    "@id": "https://gerritpetersenconsulting.github.io/GetVaultPDF/#publisher"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://gerritpetersenconsulting.github.io/GetVaultPDF/en/ai-pdf-assistant.html#webpage",
+   "url": "https://gerritpetersenconsulting.github.io/GetVaultPDF/en/ai-pdf-assistant.html",
+   "name": "AI assistant for PDFs, on your PC or your own network | GetVaultPDF",
+   "description": "Ask questions about PDFs, summarize contracts, have forms and tables filled in. The AI of GetVaultPDF runs on your PC or on your own network, and fixed checks verify the values.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://gerritpetersenconsulting.github.io/GetVaultPDF/#website"
+   },
+   "about": {
+    "@id": "https://gerritpetersenconsulting.github.io/GetVaultPDF/en/#software"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://gerritpetersenconsulting.github.io/GetVaultPDF/img/startseite-hero.webp"
+   },
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Do my documents go to OpenAI, Google or another AI service?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. GetVaultPDF sends documents to no AI service on the internet. The language model runs on your PC or on a server on your own network; the AI interface refuses internet addresses and Ollama’s cloud models."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which AI is in GetVaultPDF?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A language model of your choice: by default through the free Ollama in three sizes, and also any installed Ollama chat model, Strata or a server with an OpenAI-compatible interface on your network. GetVaultPDF shows in advance for each model whether it fits your PC."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What can the AI agent change in the document?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It fills in form fields, changes table cells such as invoice lines and rewrites paragraphs. On scanned forms without fields, GetVaultPDF first creates the detected fields; “Review Fields” shows them for checking. The agent only writes the values when you click “Apply”."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I correct the suggestions?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. In the preview you correct every new value and deselect individual suggestions. Everything is applied in one step, and one click on Undo takes it all back together."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which PC is enough?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "16 GB of RAM are recommended; with a graphics card the AI answers much faster. GetVaultPDF shows in advance for each model whether it fits your PC. The three model sizes download 6.6 GB, 9.3 GB or 18 GB."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need the internet for this?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Not to work with the AI. You need it once to download Ollama and a language model, later only when you load a newer model, and for dictation once for the speech recognition model (1.6 GB). After that the AI works without the internet."
+     }
+    }
+   ],
+   "breadcrumb": {
+    "@id": "https://gerritpetersenconsulting.github.io/GetVaultPDF/en/ai-pdf-assistant.html#breadcrumb"
+   }
+  },
+  {
+   "@type": "SoftwareApplication",
+   "@id": "https://gerritpetersenconsulting.github.io/GetVaultPDF/en/#software",
+   "name": "GetVaultPDF",
+   "description": "PDF editor for Windows with AI that runs on your own PC or your own network: fill in forms, edit text in the PDF, ask questions about the document, scan, stamp, redact and compare. Buy once instead of subscribing.",
+   "url": "https://gerritpetersenconsulting.github.io/GetVaultPDF/en/",
+   "applicationCategory": "BusinessApplication",
+   "applicationSubCategory": "PDF editor",
+   "operatingSystem": "Windows 10, Windows 11",
+   "softwareVersion": "1.5",
+   "inLanguage": [
+    "de",
+    "en"
+   ],
+   "downloadUrl": "https://github.com/gerritpetersenconsulting/GetVaultPDF/releases/latest/download/GetVaultPDF_Setup_en.msi",
+   "featureList": [
+    "AI assistant and AI agent, on your PC or your own network",
+    "Fill in forms, also with the AI agent",
+    "Edit text in PDFs",
+    "Redaction that removes content for good",
+    "Compare two versions",
+    "Scanning and batch splitting",
+    "Text recognition for German and English",
+    "Stamps and account coding",
+    "Open Excel and CSV without Office",
+    "Images, video and audio in the PDF"
+   ],
+   "image": "https://gerritpetersenconsulting.github.io/GetVaultPDF/img/logo.webp",
+   "screenshot": [
+    "https://gerritpetersenconsulting.github.io/GetVaultPDF/img/startseite-hero.webp",
+    "https://gerritpetersenconsulting.github.io/GetVaultPDF/img/formular_seite.webp",
+    "https://gerritpetersenconsulting.github.io/GetVaultPDF/img/funktionen-tabelle.webp",
+    "https://gerritpetersenconsulting.github.io/GetVaultPDF/img/ki-agent-fliesstext.webp"
+   ],
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Personal",
+     "price": "29.00",
+     "priceCurrency": "EUR",
+     "availability": "https://schema.org/InStock",
+     "url": "https://getvaultpdf.lemonsqueezy.com/checkout/buy/1c0f2782-d259-42e0-b4ef-2c40f4b03f07"
+    },
+    {
+     "@type": "Offer",
+     "name": "Business, per seat",
+     "price": "79.00",
+     "priceCurrency": "EUR",
+     "availability": "https://schema.org/InStock",
+     "url": "https://gerritpetersenconsulting.github.io/GetVaultPDF/en/#pricing"
+    }
+   ],
+   "publisher": {
+    "@id": "https://gerritpetersenconsulting.github.io/GetVaultPDF/#publisher"
+   },
+   "author": {
+    "@id": "https://gerritpetersenconsulting.github.io/GetVaultPDF/#publisher"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://gerritpetersenconsulting.github.io/GetVaultPDF/en/ai-pdf-assistant.html#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://gerritpetersenconsulting.github.io/GetVaultPDF/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "AI Agent",
+     "item": "https://gerritpetersenconsulting.github.io/GetVaultPDF/en/ai-agent.html"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "AI assistant",
+     "item": "https://gerritpetersenconsulting.github.io/GetVaultPDF/en/ai-pdf-assistant.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="48x48" href="../img/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../img/favicon-192.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<!-- Von Hand gepflegt (kein Generator mehr). Gemeinsamer Rahmen: site.css und site.js. -->
+<script>document.documentElement.className+=' js'</script>
+<link rel="stylesheet" href="../tokens.css?v=1.5">
+<link rel="stylesheet" href="../base.css?v=1.5">
+<link rel="stylesheet" href="../site.css?v=1.5">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16.2 9.3"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.2l2.2 10.2a1.5 1.5 0 0 0 1.5 1.2h8.4a1.5 1.5 0 0 0 1.5-1.1L20.5 8H6.2"/><circle cx="9.5" cy="19.5" r="1.1"/><circle cx="17" cy="19.5" r="1.1"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7H8l1.5-2h5L16 7h2.5A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5z"/><circle cx="12" cy="13" r="3.4"/></symbol>
+</svg>
+
+<div class="lang-hint" id="lang-hint" lang="de" hidden>
+  <p>Diese Seite gibt es auch auf Deutsch.</p>
+  <a href="../pdf-ki-assistent.html" hreflang="de">Zur deutschen Seite</a>
+  <button type="button" aria-label="Schließen">×</button>
+</div>
+
+<header class="nav">
+  <div class="container nav-bar">
+    <a class="brand" href="index.html" aria-label="GetVaultPDF, to the homepage">
+      <img class="brand-logo" src="../img/favicon-48.png" width="26" height="26" alt=""><span class="wordmark"><span class="wm-get">Get</span><span class="wm-vault">Vault</span><span class="wm-pdf">PDF</span></span>
+    </a>
+    <nav class="nav-links" id="site-nav" aria-label="Page navigation">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="ai-agent.html">AI Agent</a>
+      <a href="models.html">LLMs &amp; Tech</a>
+      <a href="index.html#privacy">Privacy</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#faq">FAQ</a>
+      <a class="btn btn-primary menu-buy" href="index.html#pricing">Buy</a>
+    </nav>
+    <nav class="lang" aria-label="Language">
+      <a href="../pdf-ki-assistent.html" lang="de" hreflang="de" title="Deutsch">DE</a>
+      <a href="ai-pdf-assistant.html" lang="en" hreflang="en" aria-current="page">EN</a>
+    </nav>
+    <a class="btn btn-quiet nav-buy" href="index.html#pricing">Buy</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span class="nav-toggle-bars" aria-hidden="true"></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero topic-hero" aria-labelledby="topic-title">
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">›</span><a href="ai-agent.html">AI Agent</a><span aria-hidden="true">›</span><span aria-current="page">AI assistant</span></nav>
+      <h1 id="topic-title">The AI assistant for your PDFs, on your PC or your own network</h1>
+      <p class="lead">Ask the document, have long contracts summarized or give the agent a task: fill in a form, enter invoice lines, rewrite a paragraph. The AI can make mistakes, so before you apply anything, you see every change in a preview. The language model runs through Ollama, Strata or a server with an OpenAI-compatible interface, on your PC or on your own network.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/gerritpetersenconsulting/GetVaultPDF/releases/latest/download/GetVaultPDF_Setup_en.msi"><svg class="icon"><use href="#i-download"/></svg>Try free for 14&nbsp;days</a>
+        <a class="btn btn-quiet" href="index.html#pricing"><svg class="icon"><use href="#i-cart"/></svg>Buy from €29</a>
+      </div>
+      <p class="hero-note">For Windows 10 and 11 (64-bit). The free trial needs no registration and no payment details.</p>
+      <figure class="pc-frame">
+        <figcaption class="pc-frame-legend">On your PC or your own network</figcaption>
+        <img class="shot-img" src="../img/startseite-hero.webp" srcset="../img/startseite-hero-800.webp 800w, ../img/startseite-hero.webp 1683w" sizes="(max-width: 1180px) calc(100vw - 48px), 1120px" width="1683" height="1020" fetchpriority="high" decoding="async" alt="GetVaultPDF with an open lease, page thumbnails on the left, the AI summary with overview, key points and page references on the right">
+      </figure>
+    </div>
+  </section>
+
+  <section class="sec" aria-labelledby="steps-title">
+    <div class="container">
+      <div class="sec-head"><h2 id="steps-title">How the AI agent works</h2></div>
+      <ol class="steps">
+        <li><h3>Name the task</h3><p>Write or dictate under “Fill In &amp; Edit” what should be done, for example “Fill in the mandate: …” or “Enter in the table: …”.</p></li>
+        <li><h3>Assign and check</h3><p>The agent assigns each detail to a form field, a table cell or a paragraph. Fixed checks verify the values: IBAN with the length per country and check digits, BIC, date, amount, maximum lengths and the number of boxes.</p></li>
+        <li><h3>Look at the preview</h3><p>The preview shows every change with a traffic light dot and the new and previous value; on the page there are green, yellow or red frames. You correct or deselect values directly in the preview.</p></li>
+        <li><h3>Apply in one step</h3><p>Everything is applied in one step, and one click on Undo takes the selected changes back together.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec" aria-label="The agent is instructed not to make anything up">
+    <div class="container">
+      <div class="row">
+        <div class="row-text">
+          <h2>The agent is instructed not to make anything up</h2>
+          <p>Language models sometimes add what is not there. That is why the model is instructed not to make anything up and names missing details as a note. GetVaultPDF also checks for itself:</p>
+          <ul class="checks">
+            <li><svg class="icon"><use href="#i-check"/></svg>A date that does not appear in the instruction is marked yellow</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>If two IBANs or email addresses contradict each other for one field, it stays empty</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>If IBAN and BIC do not belong to the same country, GetVaultPDF warns you</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>GetVaultPDF reports empty required fields separately</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>On scans, values are deselected that appear neither in the instruction nor in the profile</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>If quantity times price does not add up in an invoice line, the line turns yellow</li>
+          </ul>
+        </div>
+        <div class="row-visual"><img class="shot-img" src="../img/formular_seite.webp" srcset="../img/formular_seite-800.webp 800w, ../img/formular_seite.webp 1600w" sizes="(max-width: 1080px) calc(100vw - 32px), 640px" width="1600" height="997" loading="lazy" decoding="async" alt="Whole page of the SEPA direct debit mandate with all values entered by the AI agent, list of changes with check results on the right"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-label="Ask questions and have documents summarized">
+    <div class="container">
+      <div class="row flip">
+        <div class="row-text">
+          <h2>Ask questions and have documents summarized</h2>
+          <p>The assistant reads the open document and answers with page references such as “S. 3” (German for p. 3); one click jumps to the passage.</p>
+          <ul class="checks">
+            <li><svg class="icon"><use href="#i-check"/></svg>The summary has the sections “Überblick”, “Kernpunkte”, “Zahlen, Daten &amp; Fristen” and “Handlungsbedarf” (overview, key points, figures, dates and deadlines, action needed), also for long contracts</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Questions such as “What is this document about?” or “What do I need to do next?”</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>For opened Excel, OpenDocument and CSV files, GetVaultPDF calculates sums and other figures itself; the model receives the results</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Answers in the language of the question; summaries are always written in German</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Suggests a title, keywords and a description; for Paperless-ngx, GetVaultPDF fills in the title and tags in the send dialog</li>
+          </ul>
+        </div>
+        <div class="row-visual"><img class="shot-img" src="../img/funktionen-tabelle.webp" srcset="../img/funktionen-tabelle-800.webp 800w, ../img/funktionen-tabelle.webp 1683w" sizes="(max-width: 1080px) calc(100vw - 32px), 640px" width="1683" height="1020" loading="lazy" decoding="async" alt="Expense list from Excel in the table view; on the right the question to the AI assistant about the rent in March and the answer €1,450.00 with date, receipt number and row"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-label="Rewrite text, right in the PDF">
+    <div class="container">
+      <div class="row">
+        <div class="row-text">
+          <h2>Rewrite text, right in the PDF</h2>
+          <p>In the “Edit Flowing Text” tool, every paragraph has an AI menu. You see the result with the new line breaks before you apply it.</p>
+          <ul class="checks">
+            <li><svg class="icon"><use href="#i-check"/></svg>Correct, shorten, make more formal or translate between German and English</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Or give your own instruction</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>GetVaultPDF restores bold and italics where the words are kept; what it cannot assign, it marks before you apply</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>What follows moves along; what no longer fits flows onto the next page</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>One click on Undo takes the whole change back</li>
+          </ul>
+        </div>
+        <div class="row-visual"><img class="shot-img" src="../img/ki-agent-fliesstext.webp" srcset="../img/ki-agent-fliesstext-800.webp 800w, ../img/ki-agent-fliesstext.webp 1683w" sizes="(max-width: 1080px) calc(100vw - 32px), 640px" width="1683" height="1020" loading="lazy" decoding="async" alt="Letter from a tax advisor: preview of shortening a paragraph (7 → 5 lines) with apply and discard; on the right the AI assistant’s suggestions for title, keywords and description"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-label="Your profile and your data">
+    <div class="container">
+      <div class="why-single">
+        <div class="row-text">
+          <h2>Your profile and your data</h2>
+          <p>In the personal profile you can store personal and professional details, so that the agent fills in forms without long instructions. It is off by default; it is stored encrypted on this PC.</p>
+          <ul class="checks">
+            <li><svg class="icon"><use href="#i-check"/></svg>The profile only goes to a model on the same PC, and only with the released details that fit the task</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Follow-up instructions: the agent takes into account the last four applied instructions for the same document</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>With emails and web pages, the AI only receives what is visible; hidden instructions do not reach the model</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>With the Business license, one AI server on the company network can do the computing for all seats; connections are only made to addresses on the PC, in the local network and in VPNs such as Tailscale</li>
+            <li><svg class="icon"><use href="#i-check"/></svg>Dictate instead of typing: after a one-time download, GetVaultPDF recognizes speech on the PC</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="sec-head"><h2 id="faq-title">Frequently asked questions about the AI assistant</h2></div>
+      <div class="faq">
+        <details open>
+          <summary>Do my documents go to OpenAI, Google or another AI service?</summary>
+          <div class="answer"><p>No. GetVaultPDF sends documents to no AI service on the internet. The language model runs on your PC or on a server on your own network; the AI interface refuses internet addresses and Ollama’s cloud models.</p></div>
+        </details>
+        <details>
+          <summary>Which AI is in GetVaultPDF?</summary>
+          <div class="answer"><p>A language model of your choice: by default through the free Ollama in three sizes, and also any installed Ollama chat model, Strata or a server with an OpenAI-compatible interface on your network. GetVaultPDF shows in advance for each model whether it fits your PC.</p></div>
+        </details>
+        <details>
+          <summary>What can the AI agent change in the document?</summary>
+          <div class="answer"><p>It fills in form fields, changes table cells such as invoice lines and rewrites paragraphs. On scanned forms without fields, GetVaultPDF first creates the detected fields; “Review Fields” shows them for checking. The agent only writes the values when you click “Apply”.</p></div>
+        </details>
+        <details>
+          <summary>Can I correct the suggestions?</summary>
+          <div class="answer"><p>Yes. In the preview you correct every new value and deselect individual suggestions. Everything is applied in one step, and one click on Undo takes it all back together.</p></div>
+        </details>
+        <details>
+          <summary>Which PC is enough?</summary>
+          <div class="answer"><p>16&nbsp;GB of RAM are recommended; with a graphics card the AI answers much faster. GetVaultPDF shows in advance for each model whether it fits your PC. The three model sizes download 6.6&nbsp;GB, 9.3&nbsp;GB or 18&nbsp;GB.</p></div>
+        </details>
+        <details>
+          <summary>Do I need the internet for this?</summary>
+          <div class="answer"><p>Not to work with the AI. You need it once to download Ollama and a language model, later only when you load a newer model, and for dictation once for the speech recognition model (1.6&nbsp;GB). After that the AI works without the internet.</p></div>
+        </details>
+      </div>
+
+      <div class="final">
+        <div>
+          <h2>Your documents belong to you.</h2>
+          <p>Try GetVaultPDF free for 14&nbsp;days, no registration.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/gerritpetersenconsulting/GetVaultPDF/releases/latest/download/GetVaultPDF_Setup_en.msi"><svg class="icon"><use href="#i-download"/></svg>Try for free</a>
+          <a class="btn btn-quiet" href="index.html#pricing"><svg class="icon"><use href="#i-cart"/></svg>Buy from €29</a>
+        </div>
+      </div>
+
+      <h2 class="more-title">More with GetVaultPDF</h2>
+      <div class="topics">
+        <a class="topic-card" href="fill-pdf-forms.html"><strong>Fill in PDF forms</strong><span>Yourself or with AI, with IBAN and BIC checks</span></a>
+        <a class="topic-card" href="redact-pdf.html"><strong>Redact PDF</strong><span>Remove content from the file, not just cover it</span></a>
+        <a class="topic-card" href="compare-pdf.html"><strong>Compare PDFs</strong><span>Changes marked word by word, also Word against PDF</span></a>
+        <a class="topic-card" href="ai-agent.html"><strong>AI Agent and Assistant</strong><span>Assistant, agent, profile, dictation and AI Image</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="container foot-grid">
+    <nav class="topics-nav" aria-label="Guides"><a href="install.html">Installation</a><a href="ai-pdf-assistant.html" aria-current="page">AI assistant</a><a href="redact-pdf.html">Redact PDF</a><a href="fill-pdf-forms.html">Fill in PDF forms</a><a href="compare-pdf.html">Compare PDFs</a></nav>
+    <nav class="legal" aria-label="Legal">
+      <a href="imprint.html">Imprint</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="license.html">License Terms</a>
+      <a href="mailto:gerritpetersen@gmx.de">Support</a>
+      <a href="../pdf-ki-assistent.html" lang="de" hreflang="de">Deutsch</a>
+    </nav>
+    <p class="colophon">
+      <span>© 2026 Gerrit Petersen</span>
+      <span>This site uses no cookies and no tracking.</span>
+      <span>Trademarks mentioned belong to their respective owners.</span>
+    </p>
+  </div>
+</footer>
+
+<script src="../site.js?v=1.5"></script>
+</body>
+</html>

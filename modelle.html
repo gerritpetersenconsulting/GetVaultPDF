@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lokale Sprachmodelle und Technik | GetVaultPDF</title>
+<meta name="description" content="Lokale Sprachmodelle in GetVaultPDF: Modellgrößen, Hardware-Erkennung, Schnittstellen und Netz-Sperre, Spracherkennung und die Technik von KI-Bild.">
+<meta property="og:title" content="Lokale Sprachmodelle und Technik | GetVaultPDF">
+<meta property="og:description" content="Lokale Sprachmodelle in GetVaultPDF: Modellgrößen, Hardware-Erkennung, Schnittstellen und Netz-Sperre, Spracherkennung und die Technik von KI-Bild.">
+<link rel="canonical" href="https://gerritpetersenconsulting.github.io/GetVaultPDF/modelle.html">
+<link rel="alternate" hreflang="de" href="https://gerritpetersenconsulting.github.io/GetVaultPDF/modelle.html">
+<link rel="alternate" hreflang="en" href="https://gerritpetersenconsulting.github.io/GetVaultPDF/en/models.html">
+<link rel="alternate" hreflang="x-default" href="https://gerritpetersenconsulting.github.io/GetVaultPDF/en/models.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GetVaultPDF">
+<meta property="og:url" content="https://gerritpetersenconsulting.github.io/GetVaultPDF/modelle.html">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:image" content="https://gerritpetersenconsulting.github.io/GetVaultPDF/img/og-de.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GetVaultPDF: KI für Dokumente, die niemand sonst sehen darf. PDF-Editor für Windows, KI auf Ihrem PC.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="max-image-preview:large">
+<meta name="theme-color" content="#F0EBE7">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://gerritpetersenconsulting.github.io/GetVaultPDF/modelle.html#webpage",
+   "url": "https://gerritpetersenconsulting.github.io/GetVaultPDF/modelle.html",
+   "name": "Lokale Sprachmodelle und Technik",
+   "description": "Lokale Sprachmodelle in GetVaultPDF: Modellgrößen, Hardware-Erkennung, Schnittstellen und Netz-Sperre, Spracherkennung und die Technik von KI-Bild.",
+   "inLanguage": "de",
+   "isPartOf": {
+    "@id": "https://gerritpetersenconsulting.github.io/GetVaultPDF/#website"
+   },
+   "breadcrumb": {
+    "@id": "https://gerritpetersenconsulting.github.io/GetVaultPDF/modelle.html#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://gerritpetersenconsulting.github.io/GetVaultPDF/modelle.html#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Startseite",
+     "item": "https://gerritpetersenconsulting.github.io/GetVaultPDF/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "LLMs & Technik",
+     "item": "https://gerritpetersenconsulting.github.io/GetVaultPDF/modelle.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="img/favicon-192.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<!-- Seite von Hand gepflegt, vor jedem Upload läuft site_check.py. Gemeinsamer Rahmen: site.css und site.js. -->
+<script>document.documentElement.className+=' js'</script>
+<link rel="stylesheet" href="tokens.css?v=1.5">
+<link rel="stylesheet" href="base.css?v=1.5">
+<link rel="stylesheet" href="site.css?v=1.5">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16.2 9.3"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.2 9.2l5.6 5.6M14.8 9.2l-5.6 5.6"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15.5" r="3.6"/><path d="M10.6 13 19 4.6M15.5 8.1l2.3 2.3M13.3 10.3l1.8 1.8"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M19.5 9A7.5 7.5 0 0 0 6 6.2M5 3.5v3.7h3.7M4.5 15A7.5 7.5 0 0 0 18 17.8M19 20.5v-3.7h-3.7"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.2l2.2 10.2a1.5 1.5 0 0 0 1.5 1.2h8.4a1.5 1.5 0 0 0 1.5-1.1L20.5 8H6.2"/><circle cx="9.5" cy="19.5" r="1.1"/><circle cx="17" cy="19.5" r="1.1"/></symbol>
+  <symbol id="i-node" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="10" rx="2"/><path d="M12 14v3M7 20h10"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M4 12h16"/></symbol>
+  <symbol id="i-convert" viewBox="0 0 24 24"><path d="M4 8.5h14.5L15 5M20 15.5H5.5L9 19"/></symbol>
+  <symbol id="i-pages" viewBox="0 0 24 24"><rect x="8" y="3.5" width="11.5" height="14.5" rx="2"/><path d="M5 7v11.5A2.5 2.5 0 0 0 7.5 21H15"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4.5 19.5l4-1 10-10a2.1 2.1 0 0 0-3-3l-10 10zM13.5 7.5l3 3"/></symbol>
+  <symbol id="i-form" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M7 9.5h10M7 14.5h4.5"/><path d="M14.5 13.2l1.4 1.4 2.6-2.6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5.5c0 4.3-3 8-7 9.5-4-1.5-7-5.2-7-9.5V6z"/><path d="M8.8 11.2h6.4"/></symbol>
+  <symbol id="i-compare" viewBox="0 0 24 24"><rect x="3" y="4" width="7.5" height="16" rx="1.5"/><rect x="13.5" y="4" width="7.5" height="16" rx="1.5"/><path d="M5.5 9h2.5M16 9h2.5M16 13h2.5"/></symbol>
+  <symbol id="i-archive" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v9.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V9M10 13h4"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 17.5h2"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V4m0 0L8 8m4-4 4 4M5 13v5.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V13"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7H8l1.5-2h5L16 7h2.5A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5z"/><circle cx="12" cy="13" r="3.4"/></symbol>
+</svg>
+
+<div class="lang-hint" id="lang-hint" lang="en" hidden>
+  <p>This page is also available in English.</p>
+  <a href="en/models.html" hreflang="en">Switch to English</a>
+  <button type="button" aria-label="Close">×</button>
+</div>
+
+<header class="nav">
+  <div class="container nav-bar">
+    <a class="brand" href="index.html" aria-label="GetVaultPDF, zur Startseite">
+      <img class="brand-logo" src="img/favicon-48.png" width="26" height="26" alt=""><span class="wordmark"><span class="wm-get">Get</span><span class="wm-vault">Vault</span><span class="wm-pdf">PDF</span></span>
+    </a>
+    <nav class="nav-links" id="site-nav" aria-label="Seitennavigation">
+      <a href="index.html">Startseite</a>
+      <a href="funktionen.html">Funktionen</a>
+      <a href="ki-agent.html">KI-Agent</a>
+      <a href="modelle.html" aria-current="page">LLMs &amp; Technik</a>
+      <a href="index.html#datenschutz">Datenschutz</a>
+      <a href="index.html#preis">Preise</a>
+      <a href="index.html#faq">FAQ</a>
+      <a class="btn btn-primary menu-buy" href="index.html#preis">Kaufen</a>
+    </nav>
+    <nav class="lang" aria-label="Sprache">
+      <a href="modelle.html" lang="de" hreflang="de" aria-current="page">DE</a>
+      <a href="en/models.html" lang="en" hreflang="en" title="English">EN</a>
+    </nav>
+    <a class="btn btn-quiet nav-buy" href="index.html#preis">Kaufen</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menü"><span class="nav-toggle-bars" aria-hidden="true"></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero topic-hero" aria-labelledby="topic-title">
+    <div class="container">
+      <nav class="crumbs" aria-label="Brotkrumen"><a href="index.html">Startseite</a><span aria-hidden="true">›</span><span aria-current="page">LLMs &amp; Technik</span></nav>
+      <h1 id="topic-title">Lokale Sprachmodelle und Technik</h1>
+      <p class="lead">Welche Sprachmodelle GetVaultPDF nutzt, was Ihr PC dafür braucht und wie die KI in Ihrem eigenen Netz bleibt.</p>
+      <p class="ki-intro">Die KI ist optional; alle anderen Funktionen arbeiten auch ohne sie. Was Assistent, Agent und KI-Bild im Alltag tun, steht unter <a href="ki-agent.html">KI-Agent und Assistent</a>.</p>
+      <nav class="fn-nav" aria-label="Auf dieser Seite"><a href="#lokal">Warum lokal</a><a href="#selbst">Selbst gerechnet</a><a href="#modelle">Modelle und Hardware</a><a href="#generationen">Neue Generationen</a><a href="#schnittstellen">Schnittstellen</a><a href="#prompts">System-Prompts</a><a href="#sprache">Spracherkennung</a><a href="#ki-bild">KI-Bild</a><a href="#verbindungen">Verbindungen</a></nav>
+    </div>
+  </section>
+
+  <section class="sec fn-sec" id="lokal" aria-labelledby="lokal-title">
+    <div class="container">
+      <div class="sec-head"><h2 id="lokal-title">Warum lokale Sprachmodelle</h2><p class="lead">Das Sprachmodell rechnet auf Ihrem PC oder auf einem Server in Ihrem lokalen Netz.</p></div>
+      <div class="details">
+        <div class="row">
+        <div class="row-text">
+        <h3>Ihre Dokumente gehen an keinen KI-Dienst</h3>
+        <p>Verträge, Rechnungen oder Mandantendaten gehen an keinen KI-Dienst eines Dritten. Die KI-Schnittstelle von GetVaultPDF lehnt Internetadressen und die Cloud-Modelle von Ollama ab.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>Keine Kosten je Seite oder Token.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Das Modell ändert sich nur, wenn Sie es aktualisieren.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Wo ein Sprachmodell schätzen würde, rechnet und prüft feste Programmlogik.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Die System-Prompts für Chat, Zusammenfassung und Metadaten lassen sich anpassen.</span></li></ul>
+        </div>
+        <div class="row-visual"><figure class="fx-fig" data-grafik="G12"><svg class="fx fx-g12 fx-sheet" viewBox="0 0 560 320" role="img" aria-labelledby="fx-g12-t fx-g12-d"><title id="fx-g12-t">Warum lokale Sprachmodelle</title><desc id="fx-g12-d">Links ein Stapel Dokumente: Verträge, Rechnungen, Mandantendaten. Ein Pfeil führt zum Sprachmodell auf dem PC oder im eigenen Netz, mit Häkchen. Der Weg zu einem KI-Dienst eines Dritten ist durchgestrichen. Darunter: keine Kosten je Seite oder Token; das Modell ändert sich nur, wenn Sie es aktualisieren.</desc><rect class="bg" x="0.75" y="0.75" width="558.5" height="318.5" rx="22"/><g class="fx-fit"><rect class="fx-card fx-box" x="24" y="32" width="170" height="160" rx="14"/><rect class="fx-paper" x="44" y="50" width="58" height="74" rx="3"/><rect class="fx-ln-d" x="51" y="59" width="31.9" height="4" rx="2"/><rect class="fx-ln" x="51" y="70" width="44" height="3" rx="1.5"/><rect class="fx-ln" x="51" y="79" width="34" height="3" rx="1.5"/><rect class="fx-ln" x="51" y="88" width="44" height="3" rx="1.5"/><rect class="fx-ln" x="51" y="97" width="34" height="3" rx="1.5"/><rect class="fx-ln" x="51" y="106" width="44" height="3" rx="1.5"/><rect class="fx-paper" x="60" y="60" width="58" height="74" rx="3"/><rect class="fx-ln-d" x="67" y="69" width="31.9" height="4" rx="2"/><rect class="fx-ln" x="67" y="80" width="44" height="3" rx="1.5"/><rect class="fx-ln" x="67" y="89" width="34" height="3" rx="1.5"/><rect class="fx-ln" x="67" y="98" width="44" height="3" rx="1.5"/><rect class="fx-ln" x="67" y="107" width="34" height="3" rx="1.5"/><rect class="fx-ln" x="67" y="116" width="44" height="3" rx="1.5"/><rect class="fx-paper" x="76" y="70" width="58" height="74" rx="3"/><rect class="fx-ln-d" x="83" y="79" width="31.9" height="4" rx="2"/><rect class="fx-ln" x="83" y="90" width="44" height="3" rx="1.5"/><rect class="fx-ln" x="83" y="99" width="34" height="3" rx="1.5"/><rect class="fx-ln" x="83" y="108" width="44" height="3" rx="1.5"/><rect class="fx-ln" x="83" y="117" width="34" height="3" rx="1.5"/><rect class="fx-ln" x="83" y="126" width="44" height="3" rx="1.5"/><text class="fx-s" x="109" y="164" text-anchor="middle">Verträge, Rechnungen,</text><text class="fx-s" x="109" y="182" text-anchor="middle">Mandantendaten</text></g><line class="fx-ar-x" x1="194" y1="86" x2="312" y2="58"/><circle class="fx-x-c" cx="253" cy="72" r="9"/><path class="fx-x-p" d="M249.4 68.4l7.2 7.2M256.6 68.4l-7.2 7.2"/><g class="fx-fit"><rect class="fx-off-r fx-box" x="318" y="32" width="218" height="52" rx="10"/><text class="fx-t fx-dim" x="427" y="63" text-anchor="middle">KI-Dienst eines Dritten</text></g><line class="fx-ar" x1="194" y1="150" x2="302" y2="150"/><polygon class="fx-ar-h" points="301,144 312,150 301,156"/><circle class="fx-tick-c" cx="253" cy="130" r="9"/><path class="fx-tick-p" d="M248.8 130.4l3 3 5.6-6.2"/><g class="fx-fit"><rect class="fx-btn-r fx-box" x="318" y="116" width="218" height="68" rx="12"/><text class="fx-t fx-bold" x="427" y="144" text-anchor="middle">Sprachmodell</text><text class="fx-s" x="427" y="166" text-anchor="middle">auf dem PC oder im eigenen Netz</text></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="24" y="214" width="512" height="36" rx="8"/><circle class="fx-tick-c" cx="44" cy="232" r="9"/><path class="fx-tick-p" d="M39.8 232.4l3 3 5.6-6.2"/><text class="fx-t" x="62" y="237">Keine Kosten je Seite oder Token</text></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="24" y="260" width="512" height="36" rx="8"/><circle class="fx-tick-c" cx="44" cy="278" r="9"/><path class="fx-tick-p" d="M39.8 278.4l3 3 5.6-6.2"/><text class="fx-t" x="62" y="283">Das Modell ändert sich nur, wenn Sie es aktualisieren</text></g></svg><figcaption>Nachgezeichnet und vereinfacht.</figcaption></figure></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec fn-sec band" id="selbst" aria-labelledby="selbst-title">
+    <div class="container">
+      <div class="sec-head"><h2 id="selbst-title">Was GetVaultPDF selbst rechnet und prüft</h2><p class="lead">Feste Programmlogik rechnet und prüft, wo ein Sprachmodell schätzen würde.</p></div>
+      <div class="details">
+        <div class="row">
+        <div class="row-text">
+        <h3>Zahlen aus Tabellen</h3>
+        <p>Für Excel-, OpenDocument- und CSV-Dateien, die in GetVaultPDF geöffnet sind, rechnet GetVaultPDF selbst: Anzahl, Summe, kleinster und größter Wert, Durchschnitt, Zeitraum und Summen je Kategorie. Das Sprachmodell bekommt die Ergebnisse.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>Summenzeilen zählen nicht doppelt, Rechnungsnummern werden nicht addiert.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Das gilt für geöffnete Tabellendateien, nicht für Tabellen in PDFs.</span></li></ul>
+        </div>
+        <div class="row-visual"><figure class="fx-fig" data-grafik="G13"><svg class="fx fx-g13 fx-sheet" viewBox="0 0 560 326" role="img" aria-labelledby="fx-g13-t fx-g13-d"><title id="fx-g13-t">Tabellenrechner und Prüfer neben dem Sprachmodell</title><desc id="fx-g13-d">Oben: Eine geöffnete Tabelle geht an den Tabellenrechner von GetVaultPDF (Summe, Anzahl, Durchschnitt, Zeitraum), die Ergebnisse bekommt das Sprachmodell. Unten: Der Vorschlag des KI-Agenten geht an die Prüfer (IBAN, BIC, Datum, Betrag, Postleitzahl und Ort, Menge mal Preis) und erscheint dann in der Vorschau mit Ampelpunkten. Darunter: Feste Programmlogik rechnet und prüft, wo ein Modell schätzen würde.</desc><rect class="bg" x="0.75" y="0.75" width="558.5" height="324.5" rx="22"/><g class="fx-fit"><rect class="fx-card fx-box" x="24" y="32" width="156" height="76" rx="12"/><rect class="fx-cell-a" x="38" y="50" width="11" height="9" rx="1"/><rect class="fx-cell-b" x="38" y="60" width="11" height="9" rx="1"/><rect class="fx-cell-b" x="38" y="70" width="11" height="9" rx="1"/><rect class="fx-cell-b" x="38" y="80" width="11" height="9" rx="1"/><rect class="fx-cell-a" x="50" y="50" width="11" height="9" rx="1"/><rect class="fx-cell-b" x="50" y="60" width="11" height="9" rx="1"/><rect class="fx-cell-b" x="50" y="70" width="11" height="9" rx="1"/><rect class="fx-cell-b" x="50" y="80" width="11" height="9" rx="1"/><rect class="fx-cell-a" x="62" y="50" width="11" height="9" rx="1"/><rect class="fx-cell-b" x="62" y="60" width="11" height="9" rx="1"/><rect class="fx-cell-b" x="62" y="70" width="11" height="9" rx="1"/><rect class="fx-cell-b" x="62" y="80" width="11" height="9" rx="1"/><text class="fx-t fx-bold" x="84" y="66">Tabelle</text><text class="fx-s" x="84" y="86">xlsx, ods, csv</text></g><line class="fx-ar" x1="180" y1="70" x2="194" y2="70"/><polygon class="fx-ar-h" points="193,64 204,70 193,76"/><g class="fx-fit"><rect class="fx-card fx-box" x="204" y="32" width="174" height="76" rx="12"/><text class="fx-t fx-bold" x="220" y="56">Tabellenrechner</text><text class="fx-s" x="220" y="76">Summe, Anzahl,</text><text class="fx-s" x="220" y="94">Durchschnitt, Zeitraum</text></g><line class="fx-ar" x1="378" y1="70" x2="392" y2="70"/><polygon class="fx-ar-h" points="391,64 402,70 391,76"/><g class="fx-fit"><rect class="fx-btn-r fx-box" x="402" y="32" width="134" height="76" rx="12"/><text class="fx-t fx-bold" x="469" y="58" text-anchor="middle">Sprachmodell</text><text class="fx-s" x="469" y="77" text-anchor="middle">bekommt die</text><text class="fx-s" x="469" y="95" text-anchor="middle">Ergebnisse</text></g><line class="fx-ar" x1="469" y1="108" x2="469" y2="132"/><polygon class="fx-ar-h" points="463,131 469,142 475,131"/><g class="fx-fit"><rect class="fx-btn-r fx-box" x="402" y="142" width="134" height="58" rx="12"/><text class="fx-t fx-bold" x="469" y="166" text-anchor="middle">Vorschlag</text><text class="fx-s" x="469" y="186" text-anchor="middle">des KI-Agenten</text></g><line class="fx-ar" x1="402" y1="171" x2="388" y2="171"/><polygon class="fx-ar-h" points="389,165 378,171 389,177"/><g class="fx-fit"><rect class="fx-card fx-box" x="204" y="142" width="174" height="100" rx="12"/><text class="fx-t fx-bold" x="220" y="166">Prüfer</text><text class="fx-s" x="220" y="186">IBAN, BIC, Datum,</text><text class="fx-s" x="220" y="204">Betrag, Postleitzahl, Ort,</text><text class="fx-s" x="220" y="222">Menge mal Preis</text></g><line class="fx-ar" x1="204" y1="171" x2="190" y2="171"/><polygon class="fx-ar-h" points="191,165 180,171 191,177"/><g class="fx-fit"><rect class="fx-card fx-box" x="24" y="142" width="156" height="100" rx="12"/><text class="fx-t fx-bold" x="38" y="166">Vorschau</text><circle class="fx-dot-g" cx="44" cy="186" r="5.5"/><rect class="fx-ln" x="56" y="183" width="96" height="6" rx="3"/><circle class="fx-dot-y" cx="44" cy="204" r="5.5"/><rect class="fx-ln" x="56" y="201" width="80" height="6" rx="3"/><circle class="fx-dot-g" cx="44" cy="222" r="5.5"/><rect class="fx-ln" x="56" y="219" width="104" height="6" rx="3"/></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="24" y="266" width="512" height="36" rx="8"/><circle class="fx-info-c" cx="44" cy="284" r="9"/><path class="fx-info-p" d="M44 283.5v5"/><circle class="fx-info-d" cx="44" cy="280" r="1.3"/><text class="fx-s" x="62" y="289">Feste Programmlogik rechnet und prüft, wo ein Modell schätzen würde</text></g></svg><figcaption>Nachgezeichnet und vereinfacht.</figcaption></figure></div>
+        </div>
+        <div class="row solo">
+        <div class="row-text">
+        <h3>Prüfer im KI-Agenten</h3>
+        <p>Bevor Sie Änderungen des KI-Agenten übernehmen, prüft GetVaultPDF die Werte selbst.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>IBAN mit der Länge je Land (rund 80 Länder) und Prüfziffer, BIC, Datum, Betrag, Postleitzahl und Ort, Höchstlängen, Kammfelder und Ankreuzfelder</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>E-Mail, Telefon, Auswahllisten, die zulässigen Zeichen für SEPA und in Rechnungszeilen Menge mal Preis</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Ein Datum, das in der Anweisung nicht vorkommt, wird gelb markiert. Widersprechen sich zwei IBANs oder E-Mail-Adressen für ein Feld, bleibt es leer.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Tippfehler in Schlüsselwörtern, die GetVaultPDF selbst auswertet, erkennt es bei einem vertauschten, fehlenden oder zusätzlichen Buchstaben, etwa „huete“ statt „heute“. Das Modell bekommt die Anweisung unverändert.</span></li></ul>
+        <p class="more"><a href="ki-agent.html#agent">Mehr zum KI-Agenten</a></p>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec fn-sec" id="modelle" aria-labelledby="modelle-title">
+    <div class="container">
+      <div class="sec-head"><h2 id="modelle-title">Hardware-Erkennung und Modellgrößen</h2><p class="lead">GetVaultPDF zeigt vorab, ob ein Modell auf Ihren PC passt. Die Wahl treffen Sie.</p></div>
+      <div class="details">
+        <div class="row">
+        <div class="row-text">
+        <h3>Hardware-Erkennung</h3>
+        <p>GetVaultPDF misst Arbeitsspeicher und Grafikspeicher (NVIDIA und AMD; Intel-Grafik wird nicht gezählt). Unter Einstellungen › KI zeigt es zu jedem Modell vorab, ob es komplett auf die Grafikkarte passt, nur teilweise, nur im Arbeitsspeicher auf dem Prozessor läuft oder zu groß für diesen PC ist. Es zeigt an und wählt nicht aus.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>Empfohlen sind 16&nbsp;GB Arbeitsspeicher; mit einer Grafikkarte antwortet die KI deutlich schneller.</span></li></ul>
+        </div>
+        <div class="row-visual"><figure class="fx-fig" data-grafik="G14"><svg class="fx fx-g14 fx-win" viewBox="0 0 560 408" role="img" aria-labelledby="fx-g14-t fx-g14-d"><title id="fx-g14-t">Hardware-Erkennung bei der Modellgröße</title><desc id="fx-g14-d">Einstellungen › KI, Modellgröße mit den Knöpfen Klein · 9B, Mittel · 14B und Groß · 27B; Groß ist gewählt. Darunter die vier möglichen Hinweise: Passt komplett auf die Grafikkarte (grün); Passt nur teilweise auf die Grafikkarte, der Rest läuft im Arbeitsspeicher (gelb); Läuft nur im Arbeitsspeicher auf dem Prozessor (grau); Zu groß für diesen PC (rot). GetVaultPDF zeigt an und wählt nicht aus.</desc><rect class="bg" x="0.75" y="0.75" width="558.5" height="406.5" rx="22"/><rect class="fx-card" x="24" y="24" width="512" height="360" rx="14"/><text class="fx-h" x="44" y="54">Modellgröße</text><g class="fx-fit"><rect class="fx-seg-box fx-box" x="44" y="66" width="472" height="40" rx="10"/><rect class="fx-seg-off" x="48" y="70" width="152" height="32" rx="7"/><text class="fx-t" x="124" y="91" text-anchor="middle">Klein · 9B</text><rect class="fx-seg-off" x="204" y="70" width="152" height="32" rx="7"/><text class="fx-t" x="280" y="91" text-anchor="middle">Mittel · 14B</text><rect class="fx-seg-on" x="360" y="70" width="152" height="32" rx="7"/><text class="fx-t fx-bold" x="436" y="91" text-anchor="middle">Groß · 27B</text></g><text class="fx-st" x="44" y="138">Mögliche Hinweise je Modell</text><g class="fx-fit"><rect class="fx-row-r fx-box" x="44" y="150" width="472" height="34" rx="8"/><circle class="fx-dot-g" cx="64" cy="167" r="5.5"/><text class="fx-t" x="80" y="172">Passt komplett auf die Grafikkarte</text></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="44" y="192" width="472" height="54" rx="8"/><circle class="fx-dot-y" cx="64" cy="209" r="5.5"/><text class="fx-t" x="80" y="214">Passt nur teilweise auf die Grafikkarte;</text><text class="fx-t" x="80" y="233">der Rest läuft im Arbeitsspeicher</text></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="44" y="254" width="472" height="34" rx="8"/><circle class="fx-dot-m" cx="64" cy="271" r="5.5"/><text class="fx-t" x="80" y="276">Läuft nur im Arbeitsspeicher auf dem Prozessor</text></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="44" y="296" width="472" height="34" rx="8"/><circle class="fx-dot-r" cx="64" cy="313" r="5.5"/><text class="fx-t" x="80" y="318">Zu groß für diesen PC</text></g><text class="fx-s" x="44" y="360">GetVaultPDF zeigt an und wählt nicht aus.</text></svg><figcaption>Nachgezeichnet und vereinfacht.</figcaption></figure></div>
+        </div>
+        <div class="row solo">
+        <div class="row-text">
+        <h3>Drei Größen für Ollama, oder Ihr Modell in Strata</h3>
+        <p>Mit Ollama schlägt GetVaultPDF immer drei Größen vor und zeigt zu jeder, ob sie auf Ihren PC passt. Genutzt wird, was installiert ist: Je Knopf nimmt GetVaultPDF automatisch das neueste installierte Modell dieser Größe; von Hand lässt sich jedes installierte Chat-Modell wählen. Ab Werk ist „Groß&nbsp;· 27B“ eingestellt.</p>
+        <table class="mtab"><caption>Die drei Größen für Ollama</caption><thead><tr><th scope="col">Knopf</th><th scope="col">Größe</th></tr></thead><tbody><tr><th scope="row">Klein<span>kompakt</span></th><td>9B</td></tr><tr><th scope="row">Mittel<span>ausgewogen, gute Antworten, auch auf Deutsch</span></th><td>14B</td></tr><tr><th scope="row">Groß<span>am stärksten, braucht viel Grafik- oder Arbeitsspeicher</span></th><td>27B</td></tr></tbody></table>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>Mit Strata nutzt GetVaultPDF das Modell, das in Strata installiert ist. Strata ist für PCs mit 64&nbsp;GB Arbeitsspeicher und 16&nbsp;GB Grafikspeicher ausgelegt, mehr geht immer; so empfehlen wir es. Damit laufen auch Modelle mit bis zu 128 Milliarden Parametern.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Fehlt das vorgeschlagene Modell, bietet GetVaultPDF „Herunterladen“ an; geladen wird über Ollama.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>„Groß&nbsp;· 27B“ läuft mit 16&nbsp;GB Grafikspeicher zum größten Teil auf der Grafikkarte, der Rest im Arbeitsspeicher; ganz passt es erst ab etwa 20&nbsp;GB.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Auch „Klein&nbsp;· 9B“ braucht mit der Standard-Kontextlänge etwa 8,5&nbsp;GB Grafikspeicher; auf Grafikkarten mit 8&nbsp;GB zeigt GetVaultPDF deshalb „teilweise“.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Welche Modelle GetVaultPDF vorschlägt, kann sich ohne Programm-Update ändern, siehe <a href="#generationen">Neue Modellgenerationen</a>.</span></li></ul>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec fn-sec band" id="generationen" aria-labelledby="generationen-title">
+    <div class="container">
+      <div class="sec-head"><h2 id="generationen-title">Neue Modellgenerationen</h2><p class="lead">GetVaultPDF erfährt ohne Programm-Update von neuen Sprach- und Bildmodellen.</p></div>
+      <div class="details">
+        <!-- RECHTSBEZUG: Sätze zu Verbindungen (Modellempfehlung von dieser Website, Download von Hugging Face) nach FAKTEN.md C; Liste im Bericht zu Paket 5 -->
+        <div class="row">
+        <div class="row-text">
+        <h3>Aktualisieren in Einstellungen › KI</h3>
+        <p>Empfiehlt GetVaultPDF eine neuere Modellgeneration, steht unter Einstellungen › KI bei „Modellgröße“ ein Hinweis „Neue Modellgeneration: …“ mit dem neuen Modell und der Downloadgröße. „Jetzt aktualisieren“ prüft bei Bedarf die Version von Ollama, lädt das Modell mit Fortschrittsanzeige (abbrechbar), speichert die neuen Standards und fragt danach „Bisheriges Modell löschen?“.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>Das gilt für Modelle über Ollama und für Knöpfe, die automatisch dem Standard folgen.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Beim Start erscheint einmal je neuer Generation ein kurzer Hinweis mit „Aktualisieren …“, nur wenn Sie die KI schon nutzen.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Die Empfehlung ist eine kleine Datei auf dieser Website. GetVaultPDF ruft sie beim Start und beim Öffnen von Einstellungen › KI ab, nur solange „Beim Start nach Updates suchen“ eingeschaltet ist. Technisch wird dabei Ihre IP-Adresse übertragen, keine Dokumente.</span></li></ul>
+        </div>
+        <div class="row-visual"><figure class="fx-fig" data-grafik="G15"><svg class="fx fx-g15 fx-win" viewBox="0 0 560 392" role="img" aria-labelledby="fx-g15-t fx-g15-d"><title id="fx-g15-t">Neue Modellgeneration in Einstellungen › KI</title><desc id="fx-g15-d">Drei Schritte. Erstens der Hinweis Neue Modellgeneration mit dem neuen Modell und der Downloadgröße und dem Knopf Jetzt aktualisieren. Zweitens der Download mit Fortschrittsanzeige und dem Knopf Abbrechen. Drittens, nachdem die neuen Standards gespeichert sind, die Rückfrage Bisheriges Modell löschen? mit den Knöpfen Löschen und Behalten.</desc><rect class="bg" x="0.75" y="0.75" width="558.5" height="390.5" rx="22"/><g class="fx-fit"><rect class="fx-card fx-box" x="24" y="24" width="512" height="112" rx="14"/><circle class="fx-info-c" cx="46" cy="49" r="9"/><path class="fx-info-p" d="M46 48.5v5"/><circle class="fx-info-d" cx="46" cy="45" r="1.3"/><text class="fx-t fx-bold" x="64" y="54">Neue Modellgeneration:</text><rect class="fx-ln" x="232.6" y="46" width="96" height="9" rx="4"/><text class="fx-s" x="64" y="76">Download ca.</text><rect class="fx-ln" x="146.8" y="69" width="26" height="8" rx="4"/><text class="fx-s" x="178.8" y="76">GB.</text><rect class="fx-cta-r" x="64" y="90" width="166" height="32" rx="8"/><text class="fx-s fx-bold fx-on-cta" x="147" y="111" text-anchor="middle">Jetzt aktualisieren</text></g><line class="fx-ar" x1="280" y1="136" x2="280" y2="150"/><polygon class="fx-ar-h" points="274,149 280,160 286,149"/><g class="fx-fit"><rect class="fx-card fx-box" x="24" y="160" width="512" height="70" rx="14"/><text class="fx-st" x="44" y="186">Download mit Fortschritt</text><rect class="fx-prog-bg" x="44" y="200" width="330" height="10" rx="5"/><rect class="fx-prog" x="44" y="200" width="206" height="10" rx="5"/><rect class="fx-btn-r" x="396" y="179" width="120" height="32" rx="8"/><text class="fx-s fx-bold" x="456" y="200" text-anchor="middle">Abbrechen</text></g><line class="fx-ar" x1="280" y1="230" x2="280" y2="248"/><polygon class="fx-ar-h" points="274,247 280,258 286,247"/><text class="fx-s" x="296" y="249">neue Standards gespeichert</text><g class="fx-fit"><rect class="fx-card fx-box" x="24" y="258" width="512" height="110" rx="14"/><text class="fx-t fx-bold" x="44" y="286">Bisheriges Modell löschen?</text><rect class="fx-ln" x="44" y="300" width="90" height="8" rx="4"/><text class="fx-s" x="142" y="308">ist installiert.</text><rect class="fx-danger-r" x="44" y="322" width="120" height="32" rx="8"/><text class="fx-s fx-bold" x="104" y="343" text-anchor="middle">Löschen</text><rect class="fx-btn-r" x="176" y="322" width="120" height="32" rx="8"/><text class="fx-s fx-bold" x="236" y="343" text-anchor="middle">Behalten</text></g></svg><figcaption>Nachgezeichnet und vereinfacht.</figcaption></figure></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec fn-sec" id="schnittstellen" aria-labelledby="schnittstellen-title">
+    <div class="container">
+      <div class="sec-head"><h2 id="schnittstellen-title">Schnittstellen und Netz-Sperre</h2><p class="lead">Ollama, Strata oder ein Server mit OpenAI-kompatibler Schnittstelle, jeweils auf dem PC oder im lokalen Netz.</p></div>
+      <div class="details">
+        <div class="row">
+        <div class="row-text">
+        <h3>Ollama, Strata oder ein Server im eigenen Netz</h3>
+        <p>Ab Werk arbeitet GetVaultPDF mit Ollama. Alternativ rechnet Strata, ein eigenständiges Programm für große Sprachmodelle, oder ein Server mit OpenAI-kompatibler Schnittstelle in Ihrem Netz.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>Ollama: „Kontextlänge“ von 2.048 bis 131.072&nbsp;Token, ab Werk 8.192. „Im Speicher halten“: 5&nbsp;Minuten, 15&nbsp;Minuten (ab Werk), 1&nbsp;Stunde, Dauerhaft oder Sofort freigeben. Beim Start prüft GetVaultPDF, ob Ollama läuft; das lässt sich abschalten.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Strata läuft auf dem PC oder im lokalen Netz und legt Kontextlänge und Speicher selbst fest. Stoppen beendet Antworten von Strata sofort.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>„OpenAI-kompatibel“ bezeichnet nur das Format der Schnittstelle. Die Daten gehen an den eingetragenen Server und nie an OpenAI. Ein API-Schlüssel ist optional und wird verschlüsselt gespeichert; die Kontextlänge legt der Server fest.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Mit der Business-Lizenz kann ein KI-Server im Firmennetz für alle Plätze rechnen.</span></li></ul>
+        </div>
+        <div class="row-visual"><figure class="fx-fig" data-grafik="G16"><svg class="fx fx-g16 fx-sheet" viewBox="0 0 560 384" role="img" aria-labelledby="fx-g16-t fx-g16-d"><title id="fx-g16-t">Die Netz-Sperre der KI-Schnittstelle</title><desc id="fx-g16-d">Links GetVaultPDF mit der KI-Schnittstelle. Erlaubt, mit Häkchen: dieser PC mit Ollama oder Strata, das lokale Netz mit einem Server im eigenen Netz, ein VPN wie Tailscale. Abgelehnt, durchgestrichen: Internetadressen, auch getarnte, und die Cloud-Modelle von Ollama, abgelehnt vor dem Senden.</desc><rect class="bg" x="0.75" y="0.75" width="558.5" height="382.5" rx="22"/><text class="fx-st" x="246" y="34">erlaubt</text><text class="fx-st" x="246" y="242">abgelehnt</text><line class="fx-ar" x1="172" y1="192" x2="256" y2="68"/><g class="fx-fit"><rect class="fx-row-r fx-box" x="246" y="44" width="290" height="48" rx="10"/><circle class="fx-tick-c" cx="268" cy="68" r="9"/><path class="fx-tick-p" d="M263.8 68.4l3 3 5.6-6.2"/><text class="fx-t fx-bold" x="288" y="65">Dieser PC</text><text class="fx-s" x="288" y="82">Ollama oder Strata auf dem PC</text></g><line class="fx-ar" x1="172" y1="192" x2="256" y2="124"/><g class="fx-fit"><rect class="fx-row-r fx-box" x="246" y="100" width="290" height="48" rx="10"/><circle class="fx-tick-c" cx="268" cy="124" r="9"/><path class="fx-tick-p" d="M263.8 124.4l3 3 5.6-6.2"/><text class="fx-t fx-bold" x="288" y="121">Lokales Netz</text><text class="fx-s" x="288" y="138">Server im eigenen Netz</text></g><line class="fx-ar" x1="172" y1="192" x2="256" y2="180"/><g class="fx-fit"><rect class="fx-row-r fx-box" x="246" y="156" width="290" height="48" rx="10"/><circle class="fx-tick-c" cx="268" cy="180" r="9"/><path class="fx-tick-p" d="M263.8 180.4l3 3 5.6-6.2"/><text class="fx-t fx-bold" x="288" y="177">VPN wie Tailscale</text><text class="fx-s" x="288" y="194">Server über das VPN</text></g><line class="fx-ar-x" x1="172" y1="192" x2="256" y2="276"/><g class="fx-fit"><rect class="fx-off-r fx-box" x="246" y="252" width="290" height="48" rx="10"/><circle class="fx-x-c" cx="268" cy="276" r="9"/><path class="fx-x-p" d="M264.4 272.4l7.2 7.2M271.6 272.4l-7.2 7.2"/><text class="fx-t fx-bold fx-dim" x="288" y="273">Internetadressen</text><text class="fx-s" x="288" y="290">auch getarnte</text></g><line class="fx-ar-x" x1="172" y1="192" x2="256" y2="332"/><g class="fx-fit"><rect class="fx-off-r fx-box" x="246" y="308" width="290" height="48" rx="10"/><circle class="fx-x-c" cx="268" cy="332" r="9"/><path class="fx-x-p" d="M264.4 328.4l7.2 7.2M271.6 328.4l-7.2 7.2"/><text class="fx-t fx-bold fx-dim" x="288" y="329">Cloud-Modelle von Ollama</text><text class="fx-s" x="288" y="346">abgelehnt, bevor Text gesendet wird</text></g><g class="fx-fit"><rect class="fx-btn-r fx-box" x="24" y="156" width="148" height="72" rx="12"/><text class="fx-t fx-bold" x="98" y="188" text-anchor="middle">GetVaultPDF</text><text class="fx-s" x="98" y="208" text-anchor="middle">KI-Schnittstelle</text></g></svg><figcaption>Nachgezeichnet und vereinfacht.</figcaption></figure></div>
+        </div>
+        <div class="row solo">
+        <div class="row-text">
+        <h3>Die Netz-Sperre in einfachen Worten</h3>
+        <p>Für die KI verbindet sich GetVaultPDF nur mit Adressen auf dem PC, im lokalen Netz und in VPNs wie Tailscale. Abgelehnt werden alle Internetadressen, auch getarnte. Cloud-Modelle von Ollama werden ausgeblendet und abgelehnt, bevor Text gesendet wird.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>Hostnamen löst GetVaultPDF bei jeder Verbindung auf und prüft das Ergebnis; danach prüft es die tatsächliche Gegenstelle noch einmal.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Ein Proxy wird nicht benutzt, eine Ausnahme lässt sich nicht einstellen.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Ein Server im eigenen Netz, der selbst an eine Cloud weiterleitet, ist für GetVaultPDF nicht erkennbar.</span></li></ul>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec fn-sec band" id="prompts" aria-labelledby="prompts-title">
+    <div class="container">
+      <div class="sec-head"><h2 id="prompts-title">Anpassbare System-Prompts</h2><p class="lead">Die Anweisungen an das Modell für Chat, Zusammenfassung und Metadaten lassen sich ändern.</p></div>
+      <div class="details">
+        <div class="row">
+        <div class="row-text">
+        <h3>Eigene Vorgaben für das Modell</h3>
+        <p>Unter Einstellungen › KI stehen bei „System-Prompts“ die Anweisungen, die GetVaultPDF dem Modell für „Chat“, „Zusammenfassung“ und „Metadaten“ mitgibt. Sie lassen sich anpassen, und „Standard wiederherstellen“ setzt sie zurück.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>Für den KI-Agenten und für Fließtext mit KI lassen sich die Anweisungen nicht anpassen.</span></li></ul>
+        </div>
+        <div class="row-visual"><figure class="fx-fig" data-grafik="G23"><svg class="fx fx-g23 fx-win" viewBox="0 0 560 312" role="img" aria-labelledby="fx-g23-t fx-g23-d"><title id="fx-g23-t">System-Prompts in Einstellungen › KI</title><desc id="fx-g23-d">Die Karte System-Prompts mit den Reitern Chat, Zusammenfassung und Metadaten; Chat ist gewählt. Darunter das Textfeld mit der Anweisung an das Modell, vereinfacht als graue Zeilen, und der Knopf Standard wiederherstellen.</desc><rect class="bg" x="0.75" y="0.75" width="558.5" height="310.5" rx="22"/><rect class="fx-card" x="24" y="24" width="512" height="264" rx="14"/><text class="fx-h" x="44" y="54">SYSTEM-PROMPTS</text><g class="fx-fit"><rect class="fx-seg-box fx-box" x="44" y="66" width="472" height="38" rx="10"/><rect class="fx-seg-on" x="48" y="70" width="152" height="30" rx="7"/><text class="fx-t fx-bold" x="124" y="90" text-anchor="middle">Chat</text><rect class="fx-seg-off" x="204" y="70" width="152" height="30" rx="7"/><text class="fx-t" x="280" y="90" text-anchor="middle">Zusammenfassung</text><rect class="fx-seg-off" x="360" y="70" width="152" height="30" rx="7"/><text class="fx-t" x="436" y="90" text-anchor="middle">Metadaten</text></g><rect class="fx-input-r" x="44" y="118" width="472" height="104" rx="8"/><rect class="fx-ln" x="60" y="134" width="410" height="6" rx="3"/><rect class="fx-ln" x="60" y="150" width="436" height="6" rx="3"/><rect class="fx-ln" x="60" y="166" width="380" height="6" rx="3"/><rect class="fx-ln" x="60" y="182" width="424" height="6" rx="3"/><rect class="fx-ln" x="60" y="198" width="250" height="6" rx="3"/><g class="fx-fit"><rect class="fx-btn-r fx-box" x="44" y="236" width="216" height="34" rx="8"/><text class="fx-s fx-bold" x="152" y="258" text-anchor="middle">Standard wiederherstellen</text></g></svg><figcaption>Nachgezeichnet und vereinfacht.</figcaption></figure></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec fn-sec" id="sprache" aria-labelledby="sprache-title">
+    <div class="container">
+      <div class="sec-head"><h2 id="sprache-title">Spracherkennung</h2><p class="lead">Die Spracheingabe läuft auf Ihrem PC.</p></div>
+      <div class="details">
+        <!-- RECHTSBEZUG: Sätze zu Verbindungen (Modellempfehlung von dieser Website, Download von Hugging Face) nach FAKTEN.md C; Liste im Bericht zu Paket 5 -->
+        <div class="row">
+        <div class="row-text">
+        <h3>Einmal laden, danach offline</h3>
+        <p>GetVaultPDF erkennt Sprache mit faster-whisper und dem Modell „large-v3-turbo“ (1,6&nbsp;GB); bei zu wenig Arbeitsspeicher nimmt es automatisch „small“ (0,5&nbsp;GB). Das Modell lädt es beim ersten Klick aufs Mikrofon einmal direkt von Hugging Face. Technisch gehen dabei Ihre IP-Adresse, Programmname und Version und die Namen der geladenen Modelldateien an Hugging Face, keine Aufnahmen und keine Dokumente; danach prüft GetVaultPDF Größe und Prüfsumme jeder Datei. Anschließend erkennt es Sprache ohne Internet.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>Aufnahmen bleiben im Arbeitsspeicher und werden weder gespeichert noch übertragen. Die Spracheingabe sendet keine Diagnosedaten an Microsoft.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Der erkannte Text wird ins Eingabefeld angehängt und nie von selbst gesendet.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Nach 10&nbsp;Minuten ohne Diktat wird das Modell aus dem Speicher entladen.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Die Spracheingabe erkennt ab Werk Deutsch.</span></li></ul>
+        </div>
+        <div class="row-visual"><figure class="fx-fig" data-grafik="G17"><svg class="fx fx-g17 fx-sheet" viewBox="0 0 560 342" role="img" aria-labelledby="fx-g17-t fx-g17-d"><title id="fx-g17-t">Spracherkennung auf dem PC</title><desc id="fx-g17-d">Erster Klick aufs Mikrofon, dann ein einmaliger Download des Modells large-v3-turbo (1,6 GB) oder small (0,5 GB) von Hugging Face; dabei gehen IP-Adresse, Programmname und Version und die Namen der Modelldateien hinaus, keine Aufnahmen und keine Dokumente, und GetVaultPDF prüft Größe und Prüfsumme jeder Datei. Danach arbeitet die Spracherkennung offline auf Ihrem PC. Aufnahmen bleiben im Arbeitsspeicher; der Text landet im Eingabefeld und wird nie von selbst gesendet; nach 10 Minuten ohne Diktat wird das Modell entladen.</desc><rect class="bg" x="0.75" y="0.75" width="558.5" height="340.5" rx="22"/><g class="fx-fit"><rect class="fx-card fx-box" x="24" y="32" width="150" height="128" rx="14"/><circle class="fx-mic-ring" cx="99" cy="74" r="24"/><rect class="fx-mic-big" x="95" y="67" width="8" height="12" rx="4"/><path class="fx-mic-big-p" d="M92 75a7 7 0 0 0 14 0M99 82v4"/><text class="fx-t fx-bold" x="99" y="126" text-anchor="middle">Erster Klick</text><text class="fx-s" x="99" y="144" text-anchor="middle">aufs Mikrofon</text></g><line class="fx-ar" x1="174" y1="96" x2="188" y2="96"/><polygon class="fx-ar-h" points="187,90 198,96 187,102"/><g class="fx-fit"><rect class="fx-card fx-box" x="198" y="32" width="166" height="128" rx="14"/><text class="fx-t fx-bold" x="281" y="58" text-anchor="middle">Einmaliger Download</text><text class="fx-s" x="281" y="80" text-anchor="middle">large-v3-turbo, 1,6 GB</text><text class="fx-s" x="281" y="98" text-anchor="middle">oder small, 0,5 GB</text><text class="fx-s" x="281" y="126" text-anchor="middle">von Hugging Face,</text><text class="fx-s" x="281" y="144" text-anchor="middle">jede Datei geprüft</text></g><line class="fx-ar" x1="364" y1="96" x2="378" y2="96"/><polygon class="fx-ar-h" points="377,90 388,96 377,102"/><g class="fx-fit"><rect class="fx-card fx-box" x="388" y="32" width="148" height="128" rx="14"/><text class="fx-t fx-bold" x="462" y="58" text-anchor="middle">Danach offline</text><text class="fx-s" x="462" y="80" text-anchor="middle">auf Ihrem PC</text><text class="fx-s" x="462" y="98" text-anchor="middle">ohne Internet</text><circle class="fx-tick-c" cx="462" cy="130" r="9"/><path class="fx-tick-p" d="M457.8 130.4l3 3 5.6-6.2"/></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="24" y="184" width="512" height="36" rx="8"/><circle class="fx-tick-c" cx="44" cy="202" r="9"/><path class="fx-tick-p" d="M39.8 202.4l3 3 5.6-6.2"/><text class="fx-t" x="62" y="207">Aufnahmen bleiben im Arbeitsspeicher</text></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="24" y="230" width="512" height="36" rx="8"/><circle class="fx-tick-c" cx="44" cy="248" r="9"/><path class="fx-tick-p" d="M39.8 248.4l3 3 5.6-6.2"/><text class="fx-t" x="62" y="253">Text landet im Eingabefeld, nie von selbst gesendet</text></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="24" y="276" width="512" height="36" rx="8"/><circle class="fx-tick-c" cx="44" cy="294" r="9"/><path class="fx-tick-p" d="M39.8 294.4l3 3 5.6-6.2"/><text class="fx-t" x="62" y="299">Nach 10 Minuten ohne Diktat aus dem Speicher entladen</text></g></svg><figcaption>Nachgezeichnet und vereinfacht.</figcaption></figure></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec fn-sec band" id="ki-bild" aria-labelledby="ki-bild-title">
+    <div class="container">
+      <div class="sec-head"><h2 id="ki-bild-title">KI-Bild: die Technik</h2><p class="lead">Das Bild entsteht auf Ihrem PC, mit einer NVIDIA-Grafikkarte.</p></div>
+      <div class="details">
+        <div class="row">
+        <div class="row-text">
+        <h3>Grafikspeicher je Bildgröße</h3>
+        <p>KI-Bild braucht eine NVIDIA-Grafikkarte mit etwa 8&nbsp;GB Grafikspeicher für 1&nbsp;MP, etwa 12&nbsp;GB für 2&nbsp;MP und etwa 16&nbsp;GB für 4K, dazu etwa 16&nbsp;GB Arbeitsspeicher. AMD-, Intel- und Prozessorgrafik reichen nicht.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>4K dauert etwa 2&nbsp;Minuten.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Die Beschreibung verarbeitet das eingestellte Sprachmodell, auf dem PC oder im eigenen Netz. Läuft es auf dem PC, gibt GetVaultPDF vorher dessen Grafikspeicher frei; einen Server im Netz fasst es nicht an.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Bereiche bearbeiten braucht ein Sprachmodell, das Bilder versteht.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Einmaliger Download von rund 20&nbsp;GB; beim Einrichten müssen kurzzeitig etwa 29&nbsp;GB auf dem Laufwerk frei sein.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Jede Datei des Bildmodells prüft GetVaultPDF nach dem Download gegen ihre SHA-256-Prüfsumme.</span></li></ul>
+        </div>
+        <div class="row-visual"><figure class="fx-fig" data-grafik="G24"><svg class="fx fx-g24 fx-sheet" viewBox="0 0 560 378" role="img" aria-labelledby="fx-g24-t fx-g24-d"><title id="fx-g24-t">KI-Bild: Grafikspeicher je Bildgröße</title><desc id="fx-g24-d">Balken für den Grafikspeicher der NVIDIA-Grafikkarte: etwa 8 GB für 1 MP, etwa 12 GB für 2 MP, etwa 16 GB für 4K. Darunter: dazu etwa 16 GB Arbeitsspeicher; AMD-, Intel- und Prozessorgrafik reichen nicht; ein Sprachmodell auf dem PC gibt vorher seinen Grafikspeicher frei.</desc><rect class="bg" x="0.75" y="0.75" width="558.5" height="376.5" rx="22"/><rect class="fx-card" x="24" y="24" width="512" height="176" rx="14"/><text class="fx-h" x="44" y="54">Grafikspeicher der NVIDIA-Grafikkarte</text><g class="fx-fit"><rect class="fx-plain fx-box" x="36" y="70" width="488" height="32" rx="6"/><text class="fx-t fx-bold" x="48" y="91">1 MP</text><rect class="fx-vbar" x="108" y="74" width="160" height="24" rx="5"/><text class="fx-s" x="278" y="91">etwa 8 GB</text></g><g class="fx-fit"><rect class="fx-plain fx-box" x="36" y="108" width="488" height="32" rx="6"/><text class="fx-t fx-bold" x="48" y="129">2 MP</text><rect class="fx-vbar" x="108" y="112" width="240" height="24" rx="5"/><text class="fx-s" x="358" y="129">etwa 12 GB</text></g><g class="fx-fit"><rect class="fx-plain fx-box" x="36" y="146" width="488" height="32" rx="6"/><text class="fx-t fx-bold" x="48" y="167">4K</text><rect class="fx-vbar" x="108" y="150" width="320" height="24" rx="5"/><text class="fx-s" x="438" y="167">etwa 16 GB</text></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="24" y="220" width="512" height="36" rx="8"/><circle class="fx-info-c" cx="44" cy="238" r="9"/><path class="fx-info-p" d="M44 237.5v5"/><circle class="fx-info-d" cx="44" cy="234" r="1.3"/><text class="fx-t" x="62" y="243">Dazu etwa 16 GB Arbeitsspeicher</text></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="24" y="266" width="512" height="36" rx="8"/><circle class="fx-x-c" cx="44" cy="284" r="9"/><path class="fx-x-p" d="M40.4 280.4l7.2 7.2M47.6 280.4l-7.2 7.2"/><text class="fx-t" x="62" y="289">AMD-, Intel- und Prozessorgrafik reichen nicht</text></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="24" y="312" width="512" height="36" rx="8"/><circle class="fx-tick-c" cx="44" cy="330" r="9"/><path class="fx-tick-p" d="M39.8 330.4l3 3 5.6-6.2"/><text class="fx-t" x="62" y="335">Ein Sprachmodell auf dem PC gibt vorher Grafikspeicher frei</text></g></svg><figcaption>Nachgezeichnet und vereinfacht.</figcaption></figure></div>
+        </div>
+        <!-- RECHTSBEZUG: Sätze zu Verbindungen (Modellempfehlung von dieser Website, Download von Hugging Face) nach FAKTEN.md C; Liste im Bericht zu Paket 5 -->
+        <div class="row solo">
+        <div class="row-text">
+        <h3>Einrichten und neue Bildmodelle</h3>
+        <p>KI-Bild läuft derzeit nur unter Windows. Das Bildmodell gibt es nur mit einem eigenen, kostenlosen Konto bei Hugging Face; was die Lizenz des Modellanbieters für die geschäftliche Nutzung bedeutet, steht unter <a href="ki-agent.html#ki-bild">KI-Bild</a>.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>Die Empfehlung für das Bildmodell kommt wie bei den Sprachmodellen von dieser Website, beim Start und nur solange „Beim Start nach Updates suchen“ eingeschaltet ist.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Wer KI-Bild schon nutzt, sieht einmal je neuer Generation einen Hinweis mit „Einrichten …“.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Eine neue Bild-Engine rechnet vor dem Umschalten ein Testbild.</span></li></ul>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec fn-sec band" id="verbindungen" aria-labelledby="verbindungen-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="verbindungen-title">Was Ihren PC verlässt, und was nicht</h2>
+        <p class="lead">Dokumente verlassen Ihren PC nur, wenn Sie sie senden. Texterkennung und KI-Berechnung laufen auf Ihrem PC oder in Ihrem Netz. Hier steht, welche Verbindungen GetVaultPDF aufbaut, wann es das tut und was dabei übertragen wird.</p>
+      </div>
+
+      <div class="privacy-grid">
+        <figure class="dia-box">
+<svg class="dia" viewBox="0 0 560 844" role="img" aria-labelledby="dia-t dia-d">
+<title id="dia-t">Was Ihren PC verlässt</title>
+<desc id="dia-d">Schaubild. In der Mitte Ihr PC: Dokumente, Dateinamen und Inhalte, Texterkennung, KI-Assistent, Spracherkennung, Persönliches Profil sowie Schwärzen und Unterschreiben. Darüber das Internet mit acht Verbindungen: Update-Prüfung bei GitHub, Modellempfehlung von dieser Website, Setup-Download von GitHub, Lizenz bei Lemon Squeezy, Spracherkennung von Hugging Face, Sprachmodelle über Ollama, KI-Bild einrichten bei Hugging Face und GitHub sowie Bildmodell-Empfehlung von dieser Website. Dort sieht der Anbieter technisch Ihre IP-Adresse. Nie dabei sind Dokumente, Dateinamen, Inhalte und Nutzungsdaten. Darunter Ihre eigenen Server und Geräte mit KI-Server, Paperless-ngx, Handy per LocalSend und Mailprogramm, nur wenn Sie sie einrichten und senden.</desc>
+<rect class="bg" x="0.75" y="0.75" width="558.5" height="842.5" rx="22"/>
+<rect class="zone-net-r" x="16" y="30" width="528" height="270" rx="20"/>
+<rect class="zl-bg" x="36" y="18" width="78" height="24"/><text class="zl" x="46" y="35">Internet</text>
+<rect class="chip-r" x="32" y="52" width="240" height="52" rx="12"/><circle class="dot-once" cx="54" cy="78" r="7"/><text class="chip-t" x="72" y="75">GitHub</text><text class="chip-s" x="72" y="93">Update-Prüfung bei jedem Start</text>
+<rect class="chip-r" x="288" y="52" width="240" height="52" rx="12"/><circle class="dot-once" cx="310" cy="78" r="7"/><text class="chip-t" x="328" y="75">Diese Website</text><text class="chip-s" x="328" y="93">Modellempfehlung beim Start</text>
+<rect class="chip-r" x="32" y="112" width="240" height="52" rx="12"/><circle class="dot-once" cx="54" cy="138" r="7"/><text class="chip-t" x="72" y="135">GitHub</text><text class="chip-s" x="72" y="153">Setup, wenn Sie installieren</text>
+<rect class="chip-r" x="288" y="112" width="240" height="52" rx="12"/><circle class="dot-once" cx="310" cy="138" r="7"/><text class="chip-t" x="328" y="135">Lemon Squeezy</text><text class="chip-s" x="328" y="153">Lizenz, einmalig</text>
+<rect class="chip-r" x="32" y="172" width="240" height="52" rx="12"/><circle class="dot-once" cx="54" cy="198" r="7"/><text class="chip-t" x="72" y="195">Hugging Face</text><text class="chip-s" x="72" y="213">Spracherkennung, einmalig</text>
+<rect class="chip-r" x="288" y="172" width="240" height="52" rx="12"/><circle class="dot-once" cx="310" cy="198" r="7"/><text class="chip-t" x="328" y="195">Ollama</text><text class="chip-s" x="328" y="213">Sprachmodell, wenn Sie laden</text>
+<rect class="chip-r" x="32" y="232" width="240" height="52" rx="12"/><circle class="dot-once" cx="54" cy="258" r="7"/><text class="chip-t" x="72" y="255">Hugging Face, GitHub</text><text class="chip-s" x="72" y="273">KI-Bild, wenn Sie es einrichten</text>
+<rect class="chip-r" x="288" y="232" width="240" height="52" rx="12"/><circle class="dot-once" cx="310" cy="258" r="7"/><text class="chip-t" x="328" y="255">Diese Website</text><text class="chip-s" x="328" y="273">Bildmodell-Empfehlung</text>
+<circle class="stop-c" cx="50" cy="346" r="14"/><path class="stop-x" d="M44 340l12 12M56 340l-12 12"/>
+<text class="nie-t" x="74" y="336">Nie dabei:</text><text class="nie-s" x="74" y="354">Dokumente, Dateinamen,</text><text class="nie-s" x="74" y="371">Inhalte, Nutzungsdaten</text>
+<line class="ar-net" x1="300" y1="386" x2="300" y2="317"/><polygon class="ar-net-h" points="294,318 300,306 306,318"/>
+<line class="ar-net" x1="336" y1="386" x2="336" y2="317"/><polygon class="ar-net-h" points="330,318 336,306 342,318"/>
+<line class="ar-net" x1="372" y1="386" x2="372" y2="317"/><polygon class="ar-net-h" points="366,318 372,306 378,318"/>
+<text class="ip-t" x="396" y="342">Der Anbieter sieht</text><text class="ip-t" x="396" y="359">technisch Ihre</text><text class="ip-t" x="396" y="376">IP-Adresse</text>
+<rect class="zone-pc-glow" x="16" y="390" width="528" height="206" rx="20"/>
+<rect class="zone-pc-r" x="16" y="390" width="528" height="206" rx="20"/>
+<rect class="zl-bg" x="36" y="378" width="66" height="24"/><text class="zl zl-pc" x="46" y="395">Ihr PC</text>
+<circle class="tick-c" cx="44" cy="444" r="9"/><path class="tick-p" d="M39.8 444.4l3 3 5.6-6.2"/><text class="pc-item" x="62" y="449">Dokumente, Dateinamen, Inhalte</text>
+<circle class="tick-c" cx="312" cy="444" r="9"/><path class="tick-p" d="M307.8 444.4l3 3 5.6-6.2"/><text class="pc-item" x="330" y="449">Spracherkennung</text>
+<circle class="tick-c" cx="44" cy="494" r="9"/><path class="tick-p" d="M39.8 494.4l3 3 5.6-6.2"/><text class="pc-item" x="62" y="499">Texterkennung</text>
+<circle class="tick-c" cx="312" cy="494" r="9"/><path class="tick-p" d="M307.8 494.4l3 3 5.6-6.2"/><text class="pc-item" x="330" y="499">Persönliches Profil</text>
+<circle class="tick-c" cx="44" cy="544" r="9"/><path class="tick-p" d="M39.8 544.4l3 3 5.6-6.2"/><text class="pc-item" x="62" y="549">KI-Assistent</text>
+<circle class="tick-c" cx="312" cy="544" r="9"/><path class="tick-p" d="M307.8 544.4l3 3 5.6-6.2"/><text class="pc-item" x="330" y="549">Schwärzen, Unterschreiben</text>
+<line class="ar-lan" x1="100" y1="653" x2="100" y2="613"/><polygon class="ar-lan-h" points="94,614 100,602 106,614"/><polygon class="ar-lan-h" points="94,652 100,664 106,652"/>
+<line class="ar-lan" x1="460" y1="653" x2="460" y2="613"/><polygon class="ar-lan-h" points="454,614 460,602 466,614"/><polygon class="ar-lan-h" points="454,652 460,664 466,652"/>
+<text class="band-t" x="280" y="644" text-anchor="middle">Nur wenn Sie senden oder einrichten</text>
+<rect class="zone-lan-r" x="16" y="680" width="528" height="148" rx="20"/>
+<rect class="zl-bg" x="36" y="668" width="408" height="24"/><text class="zl" x="46" y="685">Ihre eigenen Server und Geräte, nur wenn Sie sie einrichten</text>
+<rect class="chip-r" x="32" y="704" width="240" height="52" rx="12"/><circle class="dot-lan" cx="54" cy="730" r="7"/><text class="chip-t" x="72" y="727">KI-Server</text><text class="chip-s" x="72" y="745">nur lokale Adressen</text>
+<rect class="chip-r" x="288" y="704" width="240" height="52" rx="12"/><circle class="dot-lan" cx="310" cy="730" r="7"/><text class="chip-t" x="328" y="727">Paperless-ngx</text><text class="chip-s" x="328" y="745">wenn Sie dorthin senden</text>
+<rect class="chip-r" x="32" y="764" width="240" height="52" rx="12"/><circle class="dot-lan" cx="54" cy="790" r="7"/><text class="chip-t" x="72" y="787">Handy per LocalSend</text><text class="chip-s" x="72" y="805">direkt und verschlüsselt</text>
+<rect class="chip-r" x="288" y="764" width="240" height="52" rx="12"/><circle class="dot-lan" cx="310" cy="790" r="7"/><text class="chip-t" x="328" y="787">Mailprogramm</text><text class="chip-s" x="328" y="805">GetVaultPDF verschickt nichts</text>
+</svg>
+          <figcaption class="dia-cap">Vereinfachte Darstellung, die Einzelheiten stehen in der Liste.</figcaption>
+        </figure>
+        <div class="conns">
+          <div class="conn-group">
+            <h3>Verbindungen ins Internet</h3>
+            <ul class="conn-list">
+              <li><strong>Update-Prüfung beim Start: Programmname und Version, an GitHub</strong><span>Automatisch bei jedem Start. Abschaltbar unter Einstellungen › Allgemein („Beim Start nach Updates suchen“, ab Werk an).</span></li>
+              <li><strong>Modellempfehlung von dieser Website</strong><span>GetVaultPDF ruft eine kleine Datei mit empfohlenen Sprachmodellen ab, automatisch beim Start und beim Öffnen von Einstellungen › KI. Der Schalter ist derselbe wie bei der Update-Prüfung.</span></li>
+              <li><strong>Setup-Download von GitHub</strong><span>Nur wenn Sie „Jetzt installieren“ wählen. Vor der Installation prüft GetVaultPDF das Setup anhand der Prüfsumme, die GitHub zur Datei angibt.</span></li>
+              <li><strong>Lizenzaktivierung bei Lemon Squeezy</strong><span>Einmalig: Lizenzschlüssel und ein zufälliger Gerätename, kein Rechner- oder Benutzername. Danach prüft GetVaultPDF die Lizenz nur auf Ihrem PC.</span></li>
+              <li><strong>Spracherkennung von Hugging Face</strong><span>Einmalig beim ersten Klick aufs Mikrofon. Übertragen werden Programmname und Version und die Namen der geladenen Modelldateien, keine Aufnahmen, keine Dokumente. GetVaultPDF prüft Größe und Prüfsumme jeder Datei und erkennt danach Sprache ohne Internet.</span></li>
+              <li><strong>Sprachmodelle über Ollama</strong><span>Wenn Sie ein Sprachmodell herunterladen oder aktualisieren, lädt Ollama es herunter.</span></li>
+              <li><strong>KI-Bild einrichten: Hugging Face und GitHub</strong><span>Nur wenn Sie KI-Bild einrichten: GetVaultPDF lädt das Bildmodell mit Ihrem eigenen Konto und Lese-Token von Hugging Face und die Bild-Engine von GitHub. Richten Sie KI-Bild nicht ein, entfallen diese Verbindungen.</span></li>
+              <li><strong>Bildmodell-Empfehlung von dieser Website</strong><span>Wie die Modellempfehlung, auch für das Bildmodell: automatisch beim Start, mit demselben Schalter wie die Update-Prüfung.</span></li>
+            </ul>
+            <p class="fine">Bei jeder dieser Verbindungen sieht der Anbieter technisch Ihre IP-Adresse.</p>
+            <p class="never-note"><svg class="icon"><use href="#i-x"/></svg><span>Bei keiner dieser Verbindungen gehen Dokumente, Dateinamen, Inhalte oder Nutzungsdaten mit, und es gibt kein Tracking.</span></p>
+          </div>
+          <div class="conn-group">
+            <h3>Ihre eigenen Server und Geräte, nur wenn Sie sie einrichten</h3>
+            <ul class="conn-list">
+              <li><strong>KI-Server auf Ihrem PC oder im lokalen Netz</strong><span>Ollama, Strata oder ein Server mit OpenAI-kompatibler Schnittstelle. „OpenAI-kompatibel“ nennt nur das Format der Schnittstelle; die Daten gehen an den Server, den Sie eintragen, nicht an OpenAI.</span></li>
+              <li><strong>Eigener Paperless-ngx-Server</strong><span>Dokument, Titel, Tags und Zugangstoken gehen dorthin, wenn Sie senden. Der Server steht dort, wo Sie ihn einrichten, im eigenen Netz oder im Internet; dann gehen die Dokumente dorthin.</span></li>
+              <li><strong>Handy und Rechner im selben Netz, per LocalSend</strong><span>Solange GetVaultPDF läuft und der Empfang eingeschaltet ist, ist Ihr PC für Geräte mit der App LocalSend sichtbar, mit Rechnername und Betriebssystem. Dateien gehen direkt und verschlüsselt von Gerät zu Gerät. Vor jedem Empfang fragt GetVaultPDF Sie. Abschaltbar unter Einstellungen › LocalSend mit „Dateien von Geräten in der Nähe empfangen“.</span></li>
+              <li><strong>Mailprogramm</strong><span>„Per E-Mail senden“ übergibt das Dokument an Ihr eigenes Mailprogramm. GetVaultPDF verschickt selbst nichts.</span></li>
+            </ul>
+          </div>
+          <div class="conn-group">
+            <h3>Ohne jede Verbindung</h3>
+            <p class="conn-text">Ohne Verbindung arbeiten die Prüfung digitaler Signaturen (keine Abfrage bei Zertifizierungsstellen), das Umwandeln von E-Mails und Webseiten (keine Bilder aus dem Internet, keine Skripte), die Texterkennung, die Spracherkennung nach dem einmaligen Download und die Lizenzprüfung nach der Aktivierung. GetVaultPDF sammelt keine Nutzungsdaten und hat kein Tracking.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="notes">
+        <div>
+          <h3>Versteckte Anweisungen kommen nicht durch</h3>
+          <p>Bei E-Mails und Webseiten bekommt die KI nur, was im Dokument sichtbar ist. Unsichtbarer Text, etwa getarnte Anweisungen in einer Mail, erreicht das Modell nicht.</p>
+        </div>
+        <div>
+          <h3>Keine Lesebestätigung durch Bilder</h3>
+          <p>Beim Öffnen von E-Mails lädt GetVaultPDF keine Bilder aus dem Internet nach. Ein Absender kann daran nicht erkennen, dass Sie die Mail geöffnet haben.</p>
+        </div>
+        <div>
+          <h3>KI nur auf dem PC oder im eigenen Netz</h3>
+          <p>Für die KI verbindet sich GetVaultPDF nur mit Adressen auf Ihrem PC, im lokalen Netz und in VPNs wie Tailscale. Internetadressen lehnt es ab, auch getarnte. Cloud-Modelle von Ollama blendet es aus und lehnt sie ab, bevor Text gesendet wird. Eine Ausnahme lässt sich nicht einstellen. Leitet ein Server in Ihrem Netz selbst an einen Cloud-Dienst weiter, kann GetVaultPDF das nicht erkennen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-label="Mehr zu GetVaultPDF">
+    <div class="container">
+      <div class="final">
+        <div>
+          <h2>Lokale KI ausprobieren</h2>
+          <p>Testen Sie GetVaultPDF 14&nbsp;Tage kostenlos, ohne Registrierung.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/gerritpetersenconsulting/GetVaultPDF/releases/latest/download/GetVaultPDF_Setup_en.msi"><svg class="icon"><use href="#i-download"/></svg>Kostenlos testen</a>
+          <a class="btn btn-quiet" href="index.html#preis"><svg class="icon"><use href="#i-cart"/></svg>Kaufen ab 29&nbsp;€</a>
+        </div>
+      </div>
+      <h2 class="more-title">Mehr zu GetVaultPDF</h2>
+      <div class="topics ways">
+        <a class="topic-card" href="ki-agent.html"><strong>KI-Agent und Assistent</strong><span>Fragen zum Dokument, Formulare ausfüllen, Absätze überarbeiten und Bilder erzeugen</span></a>
+        <a class="topic-card" href="funktionen.html"><strong>PDF-Werkzeuge und Abläufe</strong><span>Bearbeiten, Formulare, Unterschreiben, Schwärzen, Vergleichen, Scannen und Teilen</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="container foot-grid">
+    <nav class="topics-nav" aria-label="Anleitungen"><a href="installieren.html">Installation</a><a href="pdf-ki-assistent.html">KI-Assistent</a><a href="pdf-schwaerzen.html">PDF schwärzen</a><a href="pdf-formular-ausfuellen.html">PDF-Formular ausfüllen</a><a href="pdf-vergleichen.html">PDF vergleichen</a></nav>
+    <nav class="legal" aria-label="Rechtliches">
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutzerklärung</a>
+      <a href="lizenz.html">Lizenzbedingungen</a>
+      <a href="mailto:gerritpetersen@gmx.de">Support</a>
+      <a href="en/models.html" lang="en" hreflang="en">English</a>
+    </nav>
+    <p class="colophon">
+      <span>© 2026 Gerrit Petersen</span>
+      <span>Diese Seite verwendet keine Cookies und kein Tracking.</span>
+      <span>Genannte Marken gehören ihren Inhabern.</span>
+    </p>
+  </div>
+</footer>
+
+<script src="site.js?v=1.5"></script>
+</body>
+</html>

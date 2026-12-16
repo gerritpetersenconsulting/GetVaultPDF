@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "generation": 1,
+  "label": "Qwen-Standardmodelle",
+  "family": "qwen",
+  "released": "2026-10-19",
+  "notes": {
+    "de": "Standardmodelle der Modellknöpfe Klein, Mittel und Groß. Alle Modelle laufen lokal über Ollama.",
+    "en": "Standard models for the Small, Medium and Large model buttons. All models run locally through Ollama."
+  },
+  "tiers": {
+    "small": {"model": "qwen3.5:9b", "download_gb": 6.6},
+    "medium": {"model": "qwen3:14b", "download_gb": 9.3},
+    "large": {"model": "qwen3.8:27b", "download_gb": 18.0}
+  }
+}

@@ -1,0 +1,28 @@
+/* GetVaultPDF: Rechtsseiten (Impressum, Datenschutzerklärung, Lizenzbedingungen), Version 1.5.
+   Gestaltung nach design.md (Hallmark, Thema Coral): langes Dokument auf Papier, ohne Karten, ohne Verläufe, ohne Glas.
+   Kopfleiste und Fuß kommen aus site.css, Werte nur über tokens.css. */
+.legal-doc { padding-block: var(--space-2xl) var(--section-gap-s); }
+.legal-doc > .container { max-width: calc(68ch + 2 * var(--gutter)); }
+.legal-doc h1 { font-size: var(--text-display-s); line-height: 1.04; max-width: 20ch; }
+.legal-doc .sub { margin-top: var(--space-sm); font-size: var(--text-sm); color: var(--color-muted); }
+.legal-doc .note { margin-top: var(--space-lg); padding: var(--space-md) var(--space-lg); border: 1px solid var(--color-rule-2); border-radius: var(--radius-card); color: var(--color-ink); }
+.legal-doc .card { margin-top: var(--space-2xl); padding-top: var(--space-xl); border-top: 1px solid var(--color-rule); }
+.legal-doc h2 { font-size: var(--text-title); line-height: 1.2; letter-spacing: -0.015em; max-width: none; }
+.legal-doc h3 { margin-top: var(--space-xl); font-size: var(--text-md); font-weight: 600; letter-spacing: 0; }
+.legal-doc p, .legal-doc li, .legal-doc address, .legal-doc dd { font-size: var(--text-md); line-height: 1.7; color: var(--color-ink-2); }
+.legal-doc h2 + p, .legal-doc h2 + address, .legal-doc h2 + ul, .legal-doc h2 + ol, .legal-doc h2 + dl { margin-top: var(--space-md); }
+.legal-doc h3 + p { margin-top: var(--space-xs); }
+.legal-doc p + p, .legal-doc p + ul, .legal-doc ul + p, .legal-doc p + ol, .legal-doc ol + p { margin-top: var(--space-md); }
+.legal-doc address { font-style: normal; }
+.legal-doc ul, .legal-doc ol { padding-left: var(--space-lg); }
+.legal-doc li + li { margin-top: var(--space-2xs); }
+.legal-doc dl { display: grid; grid-template-columns: minmax(0, 14rem) minmax(0, 1fr); column-gap: var(--space-lg); row-gap: var(--space-xs); }
+.legal-doc dt { font-weight: 500; color: var(--color-ink); }
+.legal-doc .hl { font-weight: 500; color: var(--color-ink); }
+.legal-doc .muted { font-size: var(--text-sm); color: var(--color-muted); }
+.legal-doc a { overflow-wrap: anywhere; }
+@media (max-width: 40rem) {
+  .legal-doc dl { grid-template-columns: minmax(0, 1fr); row-gap: 0; }
+  .legal-doc dd + dt { margin-top: var(--space-sm); }
+}
+.legal-doc address.block { margin-block: var(--space-md); }

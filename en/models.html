@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Local Language Models and Technology | GetVaultPDF</title>
+<meta name="description" content="Local language models in GetVaultPDF: model sizes, hardware detection, interfaces and network lock, speech recognition and the technology behind AI Image.">
+<meta property="og:title" content="Local Language Models and Technology | GetVaultPDF">
+<meta property="og:description" content="Local language models in GetVaultPDF: model sizes, hardware detection, interfaces and network lock, speech recognition and the technology behind AI Image.">
+<link rel="canonical" href="https://gerritpetersenconsulting.github.io/GetVaultPDF/en/models.html">
+<link rel="alternate" hreflang="de" href="https://gerritpetersenconsulting.github.io/GetVaultPDF/modelle.html">
+<link rel="alternate" hreflang="en" href="https://gerritpetersenconsulting.github.io/GetVaultPDF/en/models.html">
+<link rel="alternate" hreflang="x-default" href="https://gerritpetersenconsulting.github.io/GetVaultPDF/en/models.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GetVaultPDF">
+<meta property="og:url" content="https://gerritpetersenconsulting.github.io/GetVaultPDF/en/models.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:image" content="https://gerritpetersenconsulting.github.io/GetVaultPDF/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GetVaultPDF: AI for documents no one else may see. PDF editor for Windows, AI on your PC.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="max-image-preview:large">
+<meta name="theme-color" content="#F0EBE7">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://gerritpetersenconsulting.github.io/GetVaultPDF/en/models.html#webpage",
+   "url": "https://gerritpetersenconsulting.github.io/GetVaultPDF/en/models.html",
+   "name": "Local Language Models and Technology",
+   "description": "Local language models in GetVaultPDF: model sizes, hardware detection, interfaces and network lock, speech recognition and the technology behind AI Image.",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@id": "https://gerritpetersenconsulting.github.io/GetVaultPDF/#website"
+   },
+   "breadcrumb": {
+    "@id": "https://gerritpetersenconsulting.github.io/GetVaultPDF/en/models.html#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://gerritpetersenconsulting.github.io/GetVaultPDF/en/models.html#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://gerritpetersenconsulting.github.io/GetVaultPDF/en/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "LLMs & Tech",
+     "item": "https://gerritpetersenconsulting.github.io/GetVaultPDF/en/models.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<link rel="icon" type="image/png" sizes="48x48" href="../img/favicon-48.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../img/favicon-192.png">
+<link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
+<!-- Seite von Hand gepflegt, vor jedem Upload läuft site_check.py. Gemeinsamer Rahmen: site.css und site.js. -->
+<script>document.documentElement.className+=' js'</script>
+<link rel="stylesheet" href="../tokens.css?v=1.5">
+<link rel="stylesheet" href="../base.css?v=1.5">
+<link rel="stylesheet" href="../site.css?v=1.5">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.7 2.7L16.2 9.3"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.2 9.2l5.6 5.6M14.8 9.2l-5.6 5.6"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15.5" r="3.6"/><path d="M10.6 13 19 4.6M15.5 8.1l2.3 2.3M13.3 10.3l1.8 1.8"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14"/></symbol>
+  <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M19.5 9A7.5 7.5 0 0 0 6 6.2M5 3.5v3.7h3.7M4.5 15A7.5 7.5 0 0 0 18 17.8M19 20.5v-3.7h-3.7"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.2l2.2 10.2a1.5 1.5 0 0 0 1.5 1.2h8.4a1.5 1.5 0 0 0 1.5-1.1L20.5 8H6.2"/><circle cx="9.5" cy="19.5" r="1.1"/><circle cx="17" cy="19.5" r="1.1"/></symbol>
+  <symbol id="i-node" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="10" rx="2"/><path d="M12 14v3M7 20h10"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M4 12h16"/></symbol>
+  <symbol id="i-convert" viewBox="0 0 24 24"><path d="M4 8.5h14.5L15 5M20 15.5H5.5L9 19"/></symbol>
+  <symbol id="i-pages" viewBox="0 0 24 24"><rect x="8" y="3.5" width="11.5" height="14.5" rx="2"/><path d="M5 7v11.5A2.5 2.5 0 0 0 7.5 21H15"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4.5 19.5l4-1 10-10a2.1 2.1 0 0 0-3-3l-10 10zM13.5 7.5l3 3"/></symbol>
+  <symbol id="i-form" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="2"/><path d="M7 9.5h10M7 14.5h4.5"/><path d="M14.5 13.2l1.4 1.4 2.6-2.6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5.5c0 4.3-3 8-7 9.5-4-1.5-7-5.2-7-9.5V6z"/><path d="M8.8 11.2h6.4"/></symbol>
+  <symbol id="i-compare" viewBox="0 0 24 24"><rect x="3" y="4" width="7.5" height="16" rx="1.5"/><rect x="13.5" y="4" width="7.5" height="16" rx="1.5"/><path d="M5.5 9h2.5M16 9h2.5M16 13h2.5"/></symbol>
+  <symbol id="i-archive" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1.5"/><path d="M5 9v9.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V9M10 13h4"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="2"/><path d="M11 17.5h2"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V4m0 0L8 8m4-4 4 4M5 13v5.5A1.5 1.5 0 0 0 6.5 20h11a1.5 1.5 0 0 0 1.5-1.5V13"/></symbol>
+  <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8.5A1.5 1.5 0 0 1 5.5 7H8l1.5-2h5L16 7h2.5A1.5 1.5 0 0 1 20 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 17.5z"/><circle cx="12" cy="13" r="3.4"/></symbol>
+</svg>
+
+<div class="lang-hint" id="lang-hint" lang="de" hidden>
+  <p>Diese Seite gibt es auch auf Deutsch.</p>
+  <a href="../modelle.html" hreflang="de">Zur deutschen Seite</a>
+  <button type="button" aria-label="Schließen">×</button>
+</div>
+
+<header class="nav">
+  <div class="container nav-bar">
+    <a class="brand" href="index.html" aria-label="GetVaultPDF, to the homepage">
+      <img class="brand-logo" src="../img/favicon-48.png" width="26" height="26" alt=""><span class="wordmark"><span class="wm-get">Get</span><span class="wm-vault">Vault</span><span class="wm-pdf">PDF</span></span>
+    </a>
+    <nav class="nav-links" id="site-nav" aria-label="Page navigation">
+      <a href="index.html">Home</a>
+      <a href="features.html">Features</a>
+      <a href="ai-agent.html">AI Agent</a>
+      <a href="models.html" aria-current="page">LLMs &amp; Tech</a>
+      <a href="index.html#privacy">Privacy</a>
+      <a href="index.html#pricing">Pricing</a>
+      <a href="index.html#faq">FAQ</a>
+      <a class="btn btn-primary menu-buy" href="index.html#pricing">Buy</a>
+    </nav>
+    <nav class="lang" aria-label="Language">
+      <a href="../modelle.html" lang="de" hreflang="de" title="Deutsch">DE</a>
+      <a href="models.html" lang="en" hreflang="en" aria-current="page">EN</a>
+    </nav>
+    <a class="btn btn-quiet nav-buy" href="index.html#pricing">Buy</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menu"><span class="nav-toggle-bars" aria-hidden="true"></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero topic-hero" aria-labelledby="topic-title">
+    <div class="container">
+      <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">›</span><span aria-current="page">LLMs &amp; Tech</span></nav>
+      <h1 id="topic-title">Local Language Models and Technology</h1>
+      <p class="lead">Which language models GetVaultPDF uses, what your PC needs for them and how the AI stays on your own network.</p>
+      <p class="ki-intro">The AI is optional; all other features work without it. What the assistant, the agent and AI Image do day to day is described under <a href="ai-agent.html">AI Agent and Assistant</a>.</p>
+      <nav class="fn-nav" aria-label="On this page"><a href="#why-local">Why local</a><a href="#own-logic">Own calculations</a><a href="#models">Models and hardware</a><a href="#generations">New generations</a><a href="#interfaces">Interfaces</a><a href="#prompts">System prompts</a><a href="#speech">Speech recognition</a><a href="#ai-image">AI Image</a><a href="#connections">Connections</a></nav>
+    </div>
+  </section>
+
+  <section class="sec fn-sec" id="why-local" aria-labelledby="why-local-title">
+    <div class="container">
+      <div class="sec-head"><h2 id="why-local-title">Why local language models</h2><p class="lead">The language model runs on your PC or on a server in your local network.</p></div>
+      <div class="details">
+        <div class="row">
+        <div class="row-text">
+        <h3>Your documents go to no AI service</h3>
+        <p>Contracts, invoices or client data go to no third-party AI service. The AI interface of GetVaultPDF refuses internet addresses and Ollama’s cloud models.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>No cost per page or token.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>The model only changes when you update it.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Where a language model would estimate, fixed program logic calculates and checks.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>The system prompts for chat, summary and metadata can be adjusted.</span></li></ul>
+        </div>
+        <div class="row-visual"><figure class="fx-fig" data-grafik="G12"><svg class="fx fx-g12 fx-sheet" viewBox="0 0 560 320" role="img" aria-labelledby="fx-g12-t fx-g12-d"><title id="fx-g12-t">Why local language models</title><desc id="fx-g12-d">On the left a stack of documents: contracts, invoices, client data. An arrow leads to the language model on the PC or on your own network, with a check mark. The path to a third-party AI service is crossed out. Below: no cost per page or token; the model only changes when you update it.</desc><rect class="bg" x="0.75" y="0.75" width="558.5" height="318.5" rx="22"/><g class="fx-fit"><rect class="fx-card fx-box" x="24" y="32" width="170" height="160" rx="14"/><rect class="fx-paper" x="44" y="50" width="58" height="74" rx="3"/><rect class="fx-ln-d" x="51" y="59" width="31.9" height="4" rx="2"/><rect class="fx-ln" x="51" y="70" width="44" height="3" rx="1.5"/><rect class="fx-ln" x="51" y="79" width="34" height="3" rx="1.5"/><rect class="fx-ln" x="51" y="88" width="44" height="3" rx="1.5"/><rect class="fx-ln" x="51" y="97" width="34" height="3" rx="1.5"/><rect class="fx-ln" x="51" y="106" width="44" height="3" rx="1.5"/><rect class="fx-paper" x="60" y="60" width="58" height="74" rx="3"/><rect class="fx-ln-d" x="67" y="69" width="31.9" height="4" rx="2"/><rect class="fx-ln" x="67" y="80" width="44" height="3" rx="1.5"/><rect class="fx-ln" x="67" y="89" width="34" height="3" rx="1.5"/><rect class="fx-ln" x="67" y="98" width="44" height="3" rx="1.5"/><rect class="fx-ln" x="67" y="107" width="34" height="3" rx="1.5"/><rect class="fx-ln" x="67" y="116" width="44" height="3" rx="1.5"/><rect class="fx-paper" x="76" y="70" width="58" height="74" rx="3"/><rect class="fx-ln-d" x="83" y="79" width="31.9" height="4" rx="2"/><rect class="fx-ln" x="83" y="90" width="44" height="3" rx="1.5"/><rect class="fx-ln" x="83" y="99" width="34" height="3" rx="1.5"/><rect class="fx-ln" x="83" y="108" width="44" height="3" rx="1.5"/><rect class="fx-ln" x="83" y="117" width="34" height="3" rx="1.5"/><rect class="fx-ln" x="83" y="126" width="44" height="3" rx="1.5"/><text class="fx-s" x="109" y="164" text-anchor="middle">Contracts, invoices,</text><text class="fx-s" x="109" y="182" text-anchor="middle">client data</text></g><line class="fx-ar-x" x1="194" y1="86" x2="312" y2="58"/><circle class="fx-x-c" cx="253" cy="72" r="9"/><path class="fx-x-p" d="M249.4 68.4l7.2 7.2M256.6 68.4l-7.2 7.2"/><g class="fx-fit"><rect class="fx-off-r fx-box" x="318" y="32" width="218" height="52" rx="10"/><text class="fx-t fx-dim" x="427" y="63" text-anchor="middle">Third-party AI service</text></g><line class="fx-ar" x1="194" y1="150" x2="302" y2="150"/><polygon class="fx-ar-h" points="301,144 312,150 301,156"/><circle class="fx-tick-c" cx="253" cy="130" r="9"/><path class="fx-tick-p" d="M248.8 130.4l3 3 5.6-6.2"/><g class="fx-fit"><rect class="fx-btn-r fx-box" x="318" y="116" width="218" height="68" rx="12"/><text class="fx-t fx-bold" x="427" y="144" text-anchor="middle">Language model</text><text class="fx-s" x="427" y="166" text-anchor="middle">on the PC or your own network</text></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="24" y="214" width="512" height="36" rx="8"/><circle class="fx-tick-c" cx="44" cy="232" r="9"/><path class="fx-tick-p" d="M39.8 232.4l3 3 5.6-6.2"/><text class="fx-t" x="62" y="237">No cost per page or token</text></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="24" y="260" width="512" height="36" rx="8"/><circle class="fx-tick-c" cx="44" cy="278" r="9"/><path class="fx-tick-p" d="M39.8 278.4l3 3 5.6-6.2"/><text class="fx-t" x="62" y="283">The model only changes when you update it</text></g></svg><figcaption>Redrawn and simplified.</figcaption></figure></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec fn-sec band" id="own-logic" aria-labelledby="own-logic-title">
+    <div class="container">
+      <div class="sec-head"><h2 id="own-logic-title">What GetVaultPDF calculates and checks itself</h2><p class="lead">Fixed program logic calculates and checks where a language model would estimate.</p></div>
+      <div class="details">
+        <div class="row">
+        <div class="row-text">
+        <h3>Numbers from spreadsheets</h3>
+        <p>For Excel, OpenDocument and CSV files opened in GetVaultPDF, GetVaultPDF calculates itself: count, sum, smallest and largest value, average, period and totals per category. The language model receives the results.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>Total rows are not counted twice, invoice numbers are not added up.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>This applies to opened spreadsheet files, not to tables in PDFs.</span></li></ul>
+        </div>
+        <div class="row-visual"><figure class="fx-fig" data-grafik="G13"><svg class="fx fx-g13 fx-sheet" viewBox="0 0 560 326" role="img" aria-labelledby="fx-g13-t fx-g13-d"><title id="fx-g13-t">Table calculator and checks next to the language model</title><desc id="fx-g13-d">Top: an opened spreadsheet goes to the table calculator of GetVaultPDF (sum, count, average, period); the language model receives the results. Bottom: the suggestion of the AI agent goes to the checks (IBAN, BIC, date, amount, postcode and town, quantity times price) and then appears in the preview with traffic light dots. Below: fixed logic calculates and checks where a model would estimate.</desc><rect class="bg" x="0.75" y="0.75" width="558.5" height="324.5" rx="22"/><g class="fx-fit"><rect class="fx-card fx-box" x="24" y="32" width="156" height="76" rx="12"/><rect class="fx-cell-a" x="38" y="50" width="11" height="9" rx="1"/><rect class="fx-cell-b" x="38" y="60" width="11" height="9" rx="1"/><rect class="fx-cell-b" x="38" y="70" width="11" height="9" rx="1"/><rect class="fx-cell-b" x="38" y="80" width="11" height="9" rx="1"/><rect class="fx-cell-a" x="50" y="50" width="11" height="9" rx="1"/><rect class="fx-cell-b" x="50" y="60" width="11" height="9" rx="1"/><rect class="fx-cell-b" x="50" y="70" width="11" height="9" rx="1"/><rect class="fx-cell-b" x="50" y="80" width="11" height="9" rx="1"/><rect class="fx-cell-a" x="62" y="50" width="11" height="9" rx="1"/><rect class="fx-cell-b" x="62" y="60" width="11" height="9" rx="1"/><rect class="fx-cell-b" x="62" y="70" width="11" height="9" rx="1"/><rect class="fx-cell-b" x="62" y="80" width="11" height="9" rx="1"/><text class="fx-t fx-bold" x="84" y="66">Spreadsheet</text><text class="fx-s" x="84" y="86">xlsx, ods, csv</text></g><line class="fx-ar" x1="180" y1="70" x2="194" y2="70"/><polygon class="fx-ar-h" points="193,64 204,70 193,76"/><g class="fx-fit"><rect class="fx-card fx-box" x="204" y="32" width="174" height="76" rx="12"/><text class="fx-t fx-bold" x="220" y="56">Table calculator</text><text class="fx-s" x="220" y="76">Sum, count,</text><text class="fx-s" x="220" y="94">average, period</text></g><line class="fx-ar" x1="378" y1="70" x2="392" y2="70"/><polygon class="fx-ar-h" points="391,64 402,70 391,76"/><g class="fx-fit"><rect class="fx-btn-r fx-box" x="402" y="32" width="134" height="76" rx="12"/><text class="fx-t fx-bold" x="469" y="58" text-anchor="middle">Language model</text><text class="fx-s" x="469" y="77" text-anchor="middle">receives the</text><text class="fx-s" x="469" y="95" text-anchor="middle">results</text></g><line class="fx-ar" x1="469" y1="108" x2="469" y2="132"/><polygon class="fx-ar-h" points="463,131 469,142 475,131"/><g class="fx-fit"><rect class="fx-btn-r fx-box" x="402" y="142" width="134" height="58" rx="12"/><text class="fx-t fx-bold" x="469" y="166" text-anchor="middle">Suggestion</text><text class="fx-s" x="469" y="186" text-anchor="middle">of the AI agent</text></g><line class="fx-ar" x1="402" y1="171" x2="388" y2="171"/><polygon class="fx-ar-h" points="389,165 378,171 389,177"/><g class="fx-fit"><rect class="fx-card fx-box" x="204" y="142" width="174" height="100" rx="12"/><text class="fx-t fx-bold" x="220" y="166">Checks</text><text class="fx-s" x="220" y="186">IBAN, BIC, date,</text><text class="fx-s" x="220" y="204">amount, postcode, town,</text><text class="fx-s" x="220" y="222">quantity times price</text></g><line class="fx-ar" x1="204" y1="171" x2="190" y2="171"/><polygon class="fx-ar-h" points="191,165 180,171 191,177"/><g class="fx-fit"><rect class="fx-card fx-box" x="24" y="142" width="156" height="100" rx="12"/><text class="fx-t fx-bold" x="38" y="166">Preview</text><circle class="fx-dot-g" cx="44" cy="186" r="5.5"/><rect class="fx-ln" x="56" y="183" width="96" height="6" rx="3"/><circle class="fx-dot-y" cx="44" cy="204" r="5.5"/><rect class="fx-ln" x="56" y="201" width="80" height="6" rx="3"/><circle class="fx-dot-g" cx="44" cy="222" r="5.5"/><rect class="fx-ln" x="56" y="219" width="104" height="6" rx="3"/></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="24" y="266" width="512" height="36" rx="8"/><circle class="fx-info-c" cx="44" cy="284" r="9"/><path class="fx-info-p" d="M44 283.5v5"/><circle class="fx-info-d" cx="44" cy="280" r="1.3"/><text class="fx-s" x="62" y="289">Fixed logic calculates and checks where a model would estimate</text></g></svg><figcaption>Redrawn and simplified.</figcaption></figure></div>
+        </div>
+        <div class="row solo">
+        <div class="row-text">
+        <h3>Checks in the AI agent</h3>
+        <p>Before you apply changes from the AI agent, GetVaultPDF checks the values itself.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>IBAN with the length per country (around 80 countries) and check digits, BIC, date, amount, postcode and town, maximum lengths, comb fields and check boxes</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Email, phone, choice lists, the characters allowed for SEPA and, in invoice lines, quantity times price</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>A date that does not appear in the instruction is marked yellow. If two IBANs or email addresses contradict each other for one field, it stays empty.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>GetVaultPDF recognizes typos in the keywords it evaluates itself when a letter is swapped, missing or extra, for example “huete” instead of “heute” (today) for the date. The model receives the instruction unchanged.</span></li></ul>
+        <p class="more"><a href="ai-agent.html#agent">More about the AI agent</a></p>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec fn-sec" id="models" aria-labelledby="models-title">
+    <div class="container">
+      <div class="sec-head"><h2 id="models-title">Hardware detection and model sizes</h2><p class="lead">GetVaultPDF shows in advance whether a model fits your PC. The choice is yours.</p></div>
+      <div class="details">
+        <div class="row">
+        <div class="row-text">
+        <h3>Hardware detection</h3>
+        <p>GetVaultPDF measures main memory and video memory (NVIDIA and AMD; Intel graphics are not counted). Under Settings › AI it shows in advance for each model whether it fits entirely on the graphics card, only partly, runs only in main memory on the processor or is too large for this PC. It shows this and does not choose for you.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>16&nbsp;GB of RAM are recommended; with a graphics card the AI answers much faster.</span></li></ul>
+        </div>
+        <div class="row-visual"><figure class="fx-fig" data-grafik="G14"><svg class="fx fx-g14 fx-win" viewBox="0 0 560 408" role="img" aria-labelledby="fx-g14-t fx-g14-d"><title id="fx-g14-t">Hardware detection for the model size</title><desc id="fx-g14-d">Settings › AI, Model size with the buttons Small · 9B, Medium · 14B and Large · 27B; Large is selected. Below, the four possible notes: Fits entirely on the graphics card (green); Only partly fits on the graphics card, the rest runs in main memory (yellow); Runs only in main memory on the processor (grey); Too large for this PC (red). GetVaultPDF shows this and does not choose for you.</desc><rect class="bg" x="0.75" y="0.75" width="558.5" height="406.5" rx="22"/><rect class="fx-card" x="24" y="24" width="512" height="360" rx="14"/><text class="fx-h" x="44" y="54">Model size</text><g class="fx-fit"><rect class="fx-seg-box fx-box" x="44" y="66" width="472" height="40" rx="10"/><rect class="fx-seg-off" x="48" y="70" width="152" height="32" rx="7"/><text class="fx-t" x="124" y="91" text-anchor="middle">Small · 9B</text><rect class="fx-seg-off" x="204" y="70" width="152" height="32" rx="7"/><text class="fx-t" x="280" y="91" text-anchor="middle">Medium · 14B</text><rect class="fx-seg-on" x="360" y="70" width="152" height="32" rx="7"/><text class="fx-t fx-bold" x="436" y="91" text-anchor="middle">Large · 27B</text></g><text class="fx-st" x="44" y="138">Possible notes per model</text><g class="fx-fit"><rect class="fx-row-r fx-box" x="44" y="150" width="472" height="34" rx="8"/><circle class="fx-dot-g" cx="64" cy="167" r="5.5"/><text class="fx-t" x="80" y="172">Fits entirely on the graphics card</text></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="44" y="192" width="472" height="54" rx="8"/><circle class="fx-dot-y" cx="64" cy="209" r="5.5"/><text class="fx-t" x="80" y="214">Only partly fits on the graphics card;</text><text class="fx-t" x="80" y="233">the rest runs in main memory</text></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="44" y="254" width="472" height="34" rx="8"/><circle class="fx-dot-m" cx="64" cy="271" r="5.5"/><text class="fx-t" x="80" y="276">Runs only in main memory on the processor</text></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="44" y="296" width="472" height="34" rx="8"/><circle class="fx-dot-r" cx="64" cy="313" r="5.5"/><text class="fx-t" x="80" y="318">Too large for this PC</text></g><text class="fx-s" x="44" y="360">GetVaultPDF shows this and does not choose for you.</text></svg><figcaption>Redrawn and simplified.</figcaption></figure></div>
+        </div>
+        <div class="row solo">
+        <div class="row-text">
+        <h3>Three sizes for Ollama, or your model in Strata</h3>
+        <p>With Ollama, GetVaultPDF always suggests three sizes and shows for each whether it fits your PC. It uses what is installed: for each button it automatically takes the newest installed model of that size; you can also choose any installed chat model by hand. “Large&nbsp;· 27B” is set by default.</p>
+        <table class="mtab"><caption>The three sizes for Ollama</caption><thead><tr><th scope="col">Button</th><th scope="col">Size</th></tr></thead><tbody><tr><th scope="row">Small<span>compact</span></th><td>9B</td></tr><tr><th scope="row">Medium<span>balanced, good answers, also in German</span></th><td>14B</td></tr><tr><th scope="row">Large<span>most capable, needs a lot of video or main memory</span></th><td>27B</td></tr></tbody></table>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>With Strata, GetVaultPDF uses the model installed in Strata. Strata is designed for PCs with 64&nbsp;GB of main memory and 16&nbsp;GB of video memory, and more always helps; this is what we recommend. With that, even models with up to 128 billion parameters run.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>If the suggested model is missing, GetVaultPDF offers “Download”; it is loaded through Ollama.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>With 16&nbsp;GB of video memory, “Large&nbsp;· 27B” runs mostly on the graphics card and the rest in main memory; it only fits entirely from about 20&nbsp;GB.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>With the standard context length, “Small&nbsp;· 9B” also needs about 8.5&nbsp;GB of video memory; on graphics cards with 8&nbsp;GB, GetVaultPDF therefore shows “partly”.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Which models GetVaultPDF suggests can change without a program update, see <a href="#generations">New model generations</a>.</span></li></ul>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec fn-sec band" id="generations" aria-labelledby="generations-title">
+    <div class="container">
+      <div class="sec-head"><h2 id="generations-title">New model generations</h2><p class="lead">GetVaultPDF learns about new language and image models without a program update.</p></div>
+      <div class="details">
+        <!-- RECHTSBEZUG: Sätze zu Verbindungen (Modellempfehlung von dieser Website, Download von Hugging Face) nach FAKTEN.md C; Liste im Bericht zu Paket 5 -->
+        <div class="row">
+        <div class="row-text">
+        <h3>Updating in Settings › AI</h3>
+        <p>When GetVaultPDF recommends a newer model generation, a note “New model generation: …” appears under Settings › AI next to “Model size”, with the new model and the download size. “Update Now” checks the Ollama version if needed, downloads the model with a progress display (can be cancelled), saves the new defaults and then asks “Delete previous model?”.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>This applies to models through Ollama and to buttons that automatically follow the default.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>At startup a short note with “Update …” appears once per new generation, only if you already use the AI.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>The recommendation is a small file on this website. GetVaultPDF fetches it at startup and when you open Settings › AI, only as long as “Check for updates at startup” is turned on. Technically your IP address is transmitted, no documents.</span></li></ul>
+        </div>
+        <div class="row-visual"><figure class="fx-fig" data-grafik="G15"><svg class="fx fx-g15 fx-win" viewBox="0 0 560 392" role="img" aria-labelledby="fx-g15-t fx-g15-d"><title id="fx-g15-t">New model generation in Settings › AI</title><desc id="fx-g15-d">Three steps. First, the note New model generation with the new model and the download size and the Update Now button. Second, the download with a progress display and the Cancel button. Third, after the new defaults are saved, the question Delete previous model? with the buttons Delete and Keep.</desc><rect class="bg" x="0.75" y="0.75" width="558.5" height="390.5" rx="22"/><g class="fx-fit"><rect class="fx-card fx-box" x="24" y="24" width="512" height="112" rx="14"/><circle class="fx-info-c" cx="46" cy="49" r="9"/><path class="fx-info-p" d="M46 48.5v5"/><circle class="fx-info-d" cx="46" cy="45" r="1.3"/><text class="fx-t fx-bold" x="64" y="54">New model generation:</text><rect class="fx-ln" x="225.3" y="46" width="96" height="9" rx="4"/><text class="fx-s" x="64" y="76">Download about</text><rect class="fx-ln" x="159.6" y="69" width="26" height="8" rx="4"/><text class="fx-s" x="191.6" y="76">GB.</text><rect class="fx-cta-r" x="64" y="90" width="166" height="32" rx="8"/><text class="fx-s fx-bold fx-on-cta" x="147" y="111" text-anchor="middle">Update Now</text></g><line class="fx-ar" x1="280" y1="136" x2="280" y2="150"/><polygon class="fx-ar-h" points="274,149 280,160 286,149"/><g class="fx-fit"><rect class="fx-card fx-box" x="24" y="160" width="512" height="70" rx="14"/><text class="fx-st" x="44" y="186">Download with progress</text><rect class="fx-prog-bg" x="44" y="200" width="330" height="10" rx="5"/><rect class="fx-prog" x="44" y="200" width="206" height="10" rx="5"/><rect class="fx-btn-r" x="396" y="179" width="120" height="32" rx="8"/><text class="fx-s fx-bold" x="456" y="200" text-anchor="middle">Cancel</text></g><line class="fx-ar" x1="280" y1="230" x2="280" y2="248"/><polygon class="fx-ar-h" points="274,247 280,258 286,247"/><text class="fx-s" x="296" y="249">new defaults saved</text><g class="fx-fit"><rect class="fx-card fx-box" x="24" y="258" width="512" height="110" rx="14"/><text class="fx-t fx-bold" x="44" y="286">Delete previous model?</text><rect class="fx-ln" x="44" y="300" width="90" height="8" rx="4"/><text class="fx-s" x="142" y="308">is installed.</text><rect class="fx-danger-r" x="44" y="322" width="120" height="32" rx="8"/><text class="fx-s fx-bold" x="104" y="343" text-anchor="middle">Delete</text><rect class="fx-btn-r" x="176" y="322" width="120" height="32" rx="8"/><text class="fx-s fx-bold" x="236" y="343" text-anchor="middle">Keep</text></g></svg><figcaption>Redrawn and simplified.</figcaption></figure></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec fn-sec" id="interfaces" aria-labelledby="interfaces-title">
+    <div class="container">
+      <div class="sec-head"><h2 id="interfaces-title">Interfaces and network lock</h2><p class="lead">Ollama, Strata or a server with an OpenAI-compatible interface, each on the PC or in the local network.</p></div>
+      <div class="details">
+        <div class="row">
+        <div class="row-text">
+        <h3>Ollama, Strata or a server on your own network</h3>
+        <p>By default GetVaultPDF works with Ollama. Alternatively, Strata, a standalone program for large language models, or a server with an OpenAI-compatible interface on your network does the computing.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>Ollama: “Context length” from 2,048 to 131,072&nbsp;tokens, 8,192 by default. “Keep in memory”: 5&nbsp;minutes, 15&nbsp;minutes (default), 1&nbsp;hour, Permanently or Release immediately. At startup GetVaultPDF checks whether Ollama is running; this can be turned off.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Strata runs on the PC or in the local network and sets the context length and memory itself. Stopping ends answers from Strata immediately.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>“OpenAI-compatible” only describes the format of the interface. The data goes to the server you enter and never to OpenAI. An API key is optional and is stored encrypted; the server sets the context length.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>With the Business license, one AI server on the company network can do the computing for all seats.</span></li></ul>
+        </div>
+        <div class="row-visual"><figure class="fx-fig" data-grafik="G16"><svg class="fx fx-g16 fx-sheet" viewBox="0 0 560 384" role="img" aria-labelledby="fx-g16-t fx-g16-d"><title id="fx-g16-t">The network lock of the AI interface</title><desc id="fx-g16-d">On the left GetVaultPDF with the AI interface. Allowed, with check marks: this PC with Ollama or Strata, the local network with a server on your own network, a VPN such as Tailscale. Refused, crossed out: internet addresses, including disguised ones, and Ollama’s cloud models, refused before sending.</desc><rect class="bg" x="0.75" y="0.75" width="558.5" height="382.5" rx="22"/><text class="fx-st" x="246" y="34">allowed</text><text class="fx-st" x="246" y="242">refused</text><line class="fx-ar" x1="172" y1="192" x2="256" y2="68"/><g class="fx-fit"><rect class="fx-row-r fx-box" x="246" y="44" width="290" height="48" rx="10"/><circle class="fx-tick-c" cx="268" cy="68" r="9"/><path class="fx-tick-p" d="M263.8 68.4l3 3 5.6-6.2"/><text class="fx-t fx-bold" x="288" y="65">This PC</text><text class="fx-s" x="288" y="82">Ollama or Strata on the PC</text></g><line class="fx-ar" x1="172" y1="192" x2="256" y2="124"/><g class="fx-fit"><rect class="fx-row-r fx-box" x="246" y="100" width="290" height="48" rx="10"/><circle class="fx-tick-c" cx="268" cy="124" r="9"/><path class="fx-tick-p" d="M263.8 124.4l3 3 5.6-6.2"/><text class="fx-t fx-bold" x="288" y="121">Local network</text><text class="fx-s" x="288" y="138">Server on your own network</text></g><line class="fx-ar" x1="172" y1="192" x2="256" y2="180"/><g class="fx-fit"><rect class="fx-row-r fx-box" x="246" y="156" width="290" height="48" rx="10"/><circle class="fx-tick-c" cx="268" cy="180" r="9"/><path class="fx-tick-p" d="M263.8 180.4l3 3 5.6-6.2"/><text class="fx-t fx-bold" x="288" y="177">VPN such as Tailscale</text><text class="fx-s" x="288" y="194">Server through the VPN</text></g><line class="fx-ar-x" x1="172" y1="192" x2="256" y2="276"/><g class="fx-fit"><rect class="fx-off-r fx-box" x="246" y="252" width="290" height="48" rx="10"/><circle class="fx-x-c" cx="268" cy="276" r="9"/><path class="fx-x-p" d="M264.4 272.4l7.2 7.2M271.6 272.4l-7.2 7.2"/><text class="fx-t fx-bold fx-dim" x="288" y="273">Internet addresses</text><text class="fx-s" x="288" y="290">including disguised ones</text></g><line class="fx-ar-x" x1="172" y1="192" x2="256" y2="332"/><g class="fx-fit"><rect class="fx-off-r fx-box" x="246" y="308" width="290" height="48" rx="10"/><circle class="fx-x-c" cx="268" cy="332" r="9"/><path class="fx-x-p" d="M264.4 328.4l7.2 7.2M271.6 328.4l-7.2 7.2"/><text class="fx-t fx-bold fx-dim" x="288" y="329">Ollama cloud models</text><text class="fx-s" x="288" y="346">refused before any text is sent</text></g><g class="fx-fit"><rect class="fx-btn-r fx-box" x="24" y="156" width="148" height="72" rx="12"/><text class="fx-t fx-bold" x="98" y="188" text-anchor="middle">GetVaultPDF</text><text class="fx-s" x="98" y="208" text-anchor="middle">AI interface</text></g></svg><figcaption>Redrawn and simplified.</figcaption></figure></div>
+        </div>
+        <div class="row solo">
+        <div class="row-text">
+        <h3>The network lock in plain words</h3>
+        <p>For the AI, GetVaultPDF only connects to addresses on the PC, in the local network and in VPNs such as Tailscale. All internet addresses are refused, including disguised ones. Ollama’s cloud models are hidden and refused before any text is sent.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>GetVaultPDF resolves host names for every connection and checks the result; then it checks the actual remote end once more.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>No proxy is used, and no exception can be set.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>A server on your own network that itself forwards to a cloud cannot be detected by GetVaultPDF.</span></li></ul>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec fn-sec band" id="prompts" aria-labelledby="prompts-title">
+    <div class="container">
+      <div class="sec-head"><h2 id="prompts-title">Adjustable system prompts</h2><p class="lead">The instructions to the model for chat, summary and metadata can be changed.</p></div>
+      <div class="details">
+        <div class="row">
+        <div class="row-text">
+        <h3>Your own instructions for the model</h3>
+        <p>Under Settings › AI, “System prompts” holds the instructions GetVaultPDF gives the model for “Chat”, “Summary” and “Metadata”. You can adjust them, and “Restore Default” resets them.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>The instructions for the AI agent and for AI text editing cannot be adjusted.</span></li></ul>
+        </div>
+        <div class="row-visual"><figure class="fx-fig" data-grafik="G23"><svg class="fx fx-g23 fx-win" viewBox="0 0 560 312" role="img" aria-labelledby="fx-g23-t fx-g23-d"><title id="fx-g23-t">System prompts in Settings › AI</title><desc id="fx-g23-d">The System prompts card with the tabs Chat, Summary and Metadata; Chat is selected. Below, the text field with the instruction to the model, simplified as grey lines, and the Restore Default button.</desc><rect class="bg" x="0.75" y="0.75" width="558.5" height="310.5" rx="22"/><rect class="fx-card" x="24" y="24" width="512" height="264" rx="14"/><text class="fx-h" x="44" y="54">SYSTEM PROMPTS</text><g class="fx-fit"><rect class="fx-seg-box fx-box" x="44" y="66" width="472" height="38" rx="10"/><rect class="fx-seg-on" x="48" y="70" width="152" height="30" rx="7"/><text class="fx-t fx-bold" x="124" y="90" text-anchor="middle">Chat</text><rect class="fx-seg-off" x="204" y="70" width="152" height="30" rx="7"/><text class="fx-t" x="280" y="90" text-anchor="middle">Summary</text><rect class="fx-seg-off" x="360" y="70" width="152" height="30" rx="7"/><text class="fx-t" x="436" y="90" text-anchor="middle">Metadata</text></g><rect class="fx-input-r" x="44" y="118" width="472" height="104" rx="8"/><rect class="fx-ln" x="60" y="134" width="410" height="6" rx="3"/><rect class="fx-ln" x="60" y="150" width="436" height="6" rx="3"/><rect class="fx-ln" x="60" y="166" width="380" height="6" rx="3"/><rect class="fx-ln" x="60" y="182" width="424" height="6" rx="3"/><rect class="fx-ln" x="60" y="198" width="250" height="6" rx="3"/><g class="fx-fit"><rect class="fx-btn-r fx-box" x="44" y="236" width="216" height="34" rx="8"/><text class="fx-s fx-bold" x="152" y="258" text-anchor="middle">Restore Default</text></g></svg><figcaption>Redrawn and simplified.</figcaption></figure></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec fn-sec" id="speech" aria-labelledby="speech-title">
+    <div class="container">
+      <div class="sec-head"><h2 id="speech-title">Speech recognition</h2><p class="lead">Dictation runs on your PC.</p></div>
+      <div class="details">
+        <!-- RECHTSBEZUG: Sätze zu Verbindungen (Modellempfehlung von dieser Website, Download von Hugging Face) nach FAKTEN.md C; Liste im Bericht zu Paket 5 -->
+        <div class="row">
+        <div class="row-text">
+        <h3>Download once, then offline</h3>
+        <p>GetVaultPDF recognizes speech with faster-whisper and the model “large-v3-turbo” (1.6&nbsp;GB); if there is too little memory, it automatically uses “small” (0.5&nbsp;GB). It downloads the model once, directly from Hugging Face, the first time you click the microphone. Technically, your IP address, the program name and version and the names of the downloaded model files go to Hugging Face, no recordings and no documents; then GetVaultPDF checks the size and checksum of every file. After that it recognizes speech without the internet.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>Recordings stay in memory and are neither saved nor transmitted. Dictation sends no diagnostic data to Microsoft.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>The recognized text is added to the input field and never sent automatically.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>After 10&nbsp;minutes without dictation, the model is unloaded from memory.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Dictation recognizes German by default.</span></li></ul>
+        </div>
+        <div class="row-visual"><figure class="fx-fig" data-grafik="G17"><svg class="fx fx-g17 fx-sheet" viewBox="0 0 560 342" role="img" aria-labelledby="fx-g17-t fx-g17-d"><title id="fx-g17-t">Speech recognition on the PC</title><desc id="fx-g17-d">First click on the microphone, then a one-time download of the model large-v3-turbo (1.6 GB) or small (0.5 GB) from Hugging Face; IP address, program name and version and the names of the model files are transmitted, no recordings and no documents, and GetVaultPDF checks the size and checksum of every file. After that, speech recognition works offline on your PC. Recordings stay in memory; the text goes into the input field and is never sent automatically; after 10 minutes without dictation the model is unloaded.</desc><rect class="bg" x="0.75" y="0.75" width="558.5" height="340.5" rx="22"/><g class="fx-fit"><rect class="fx-card fx-box" x="24" y="32" width="150" height="128" rx="14"/><circle class="fx-mic-ring" cx="99" cy="74" r="24"/><rect class="fx-mic-big" x="95" y="67" width="8" height="12" rx="4"/><path class="fx-mic-big-p" d="M92 75a7 7 0 0 0 14 0M99 82v4"/><text class="fx-t fx-bold" x="99" y="126" text-anchor="middle">First click</text><text class="fx-s" x="99" y="144" text-anchor="middle">on the microphone</text></g><line class="fx-ar" x1="174" y1="96" x2="188" y2="96"/><polygon class="fx-ar-h" points="187,90 198,96 187,102"/><g class="fx-fit"><rect class="fx-card fx-box" x="198" y="32" width="166" height="128" rx="14"/><text class="fx-t fx-bold" x="281" y="58" text-anchor="middle">One-time download</text><text class="fx-s" x="281" y="80" text-anchor="middle">large-v3-turbo, 1.6 GB</text><text class="fx-s" x="281" y="98" text-anchor="middle">or small, 0.5 GB</text><text class="fx-s" x="281" y="126" text-anchor="middle">from Hugging Face,</text><text class="fx-s" x="281" y="144" text-anchor="middle">every file checked</text></g><line class="fx-ar" x1="364" y1="96" x2="378" y2="96"/><polygon class="fx-ar-h" points="377,90 388,96 377,102"/><g class="fx-fit"><rect class="fx-card fx-box" x="388" y="32" width="148" height="128" rx="14"/><text class="fx-t fx-bold" x="462" y="58" text-anchor="middle">Then offline</text><text class="fx-s" x="462" y="80" text-anchor="middle">on your PC</text><text class="fx-s" x="462" y="98" text-anchor="middle">without the internet</text><circle class="fx-tick-c" cx="462" cy="130" r="9"/><path class="fx-tick-p" d="M457.8 130.4l3 3 5.6-6.2"/></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="24" y="184" width="512" height="36" rx="8"/><circle class="fx-tick-c" cx="44" cy="202" r="9"/><path class="fx-tick-p" d="M39.8 202.4l3 3 5.6-6.2"/><text class="fx-t" x="62" y="207">Recordings stay in memory</text></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="24" y="230" width="512" height="36" rx="8"/><circle class="fx-tick-c" cx="44" cy="248" r="9"/><path class="fx-tick-p" d="M39.8 248.4l3 3 5.6-6.2"/><text class="fx-t" x="62" y="253">Text goes into the input field, never sent automatically</text></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="24" y="276" width="512" height="36" rx="8"/><circle class="fx-tick-c" cx="44" cy="294" r="9"/><path class="fx-tick-p" d="M39.8 294.4l3 3 5.6-6.2"/><text class="fx-t" x="62" y="299">Unloaded from memory after 10 minutes without dictation</text></g></svg><figcaption>Redrawn and simplified.</figcaption></figure></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec fn-sec band" id="ai-image" aria-labelledby="ai-image-title">
+    <div class="container">
+      <div class="sec-head"><h2 id="ai-image-title">AI Image: the technology</h2><p class="lead">The image is created on your PC, with an NVIDIA graphics card.</p></div>
+      <div class="details">
+        <div class="row">
+        <div class="row-text">
+        <h3>Video memory per image size</h3>
+        <p>AI Image needs an NVIDIA graphics card with about 8&nbsp;GB of video memory for 1&nbsp;MP, about 12&nbsp;GB for 2&nbsp;MP and about 16&nbsp;GB for 4K, plus about 16&nbsp;GB of RAM. AMD, Intel and processor graphics are not enough.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>4K takes about 2&nbsp;minutes.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>The description is processed by the language model you have set up, on the PC or on your own network. If it runs on the PC, GetVaultPDF first frees its video memory; it does not touch a server on the network.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>Editing areas needs a language model that understands images.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>A one-time download of about 20&nbsp;GB; during setup about 29&nbsp;GB must be free on the drive for a short time.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>GetVaultPDF checks every file of the image model against its SHA-256 checksum after the download.</span></li></ul>
+        </div>
+        <div class="row-visual"><figure class="fx-fig" data-grafik="G24"><svg class="fx fx-g24 fx-sheet" viewBox="0 0 560 378" role="img" aria-labelledby="fx-g24-t fx-g24-d"><title id="fx-g24-t">AI Image: video memory per image size</title><desc id="fx-g24-d">Bars for the video memory of the NVIDIA graphics card: about 8 GB for 1 MP, about 12 GB for 2 MP, about 16 GB for 4K. Below: plus about 16 GB of RAM; AMD, Intel and processor graphics are not enough; a language model on the PC first frees its video memory.</desc><rect class="bg" x="0.75" y="0.75" width="558.5" height="376.5" rx="22"/><rect class="fx-card" x="24" y="24" width="512" height="176" rx="14"/><text class="fx-h" x="44" y="54">Video memory of the NVIDIA graphics card</text><g class="fx-fit"><rect class="fx-plain fx-box" x="36" y="70" width="488" height="32" rx="6"/><text class="fx-t fx-bold" x="48" y="91">1 MP</text><rect class="fx-vbar" x="108" y="74" width="160" height="24" rx="5"/><text class="fx-s" x="278" y="91">about 8 GB</text></g><g class="fx-fit"><rect class="fx-plain fx-box" x="36" y="108" width="488" height="32" rx="6"/><text class="fx-t fx-bold" x="48" y="129">2 MP</text><rect class="fx-vbar" x="108" y="112" width="240" height="24" rx="5"/><text class="fx-s" x="358" y="129">about 12 GB</text></g><g class="fx-fit"><rect class="fx-plain fx-box" x="36" y="146" width="488" height="32" rx="6"/><text class="fx-t fx-bold" x="48" y="167">4K</text><rect class="fx-vbar" x="108" y="150" width="320" height="24" rx="5"/><text class="fx-s" x="438" y="167">about 16 GB</text></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="24" y="220" width="512" height="36" rx="8"/><circle class="fx-info-c" cx="44" cy="238" r="9"/><path class="fx-info-p" d="M44 237.5v5"/><circle class="fx-info-d" cx="44" cy="234" r="1.3"/><text class="fx-t" x="62" y="243">Plus about 16 GB of RAM</text></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="24" y="266" width="512" height="36" rx="8"/><circle class="fx-x-c" cx="44" cy="284" r="9"/><path class="fx-x-p" d="M40.4 280.4l7.2 7.2M47.6 280.4l-7.2 7.2"/><text class="fx-t" x="62" y="289">AMD, Intel and processor graphics are not enough</text></g><g class="fx-fit"><rect class="fx-row-r fx-box" x="24" y="312" width="512" height="36" rx="8"/><circle class="fx-tick-c" cx="44" cy="330" r="9"/><path class="fx-tick-p" d="M39.8 330.4l3 3 5.6-6.2"/><text class="fx-t" x="62" y="335">A language model on the PC first frees video memory</text></g></svg><figcaption>Redrawn and simplified.</figcaption></figure></div>
+        </div>
+        <!-- RECHTSBEZUG: Sätze zu Verbindungen (Modellempfehlung von dieser Website, Download von Hugging Face) nach FAKTEN.md C; Liste im Bericht zu Paket 5 -->
+        <div class="row solo">
+        <div class="row-text">
+        <h3>Setup and new image models</h3>
+        <p>AI Image currently runs on Windows only. The image model is only available with your own free account at Hugging Face; what the license of the model provider means for business use is described under <a href="ai-agent.html#ai-image">AI Image</a>.</p>
+        <ul class="checks"><li><svg class="icon"><use href="#i-check"/></svg><span>Like the recommendation for language models, the recommendation for the image model comes from this website, at startup and only as long as “Check for updates at startup” is turned on.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>If you already use AI Image, you see a note with “Set Up…” once per new generation.</span></li><li><svg class="icon"><use href="#i-check"/></svg><span>A new image engine renders a test image before switching.</span></li></ul>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec fn-sec band" id="connections" aria-labelledby="connections-title">
+    <div class="container">
+      <div class="sec-head">
+        <h2 id="connections-title">What leaves your PC, and what doesn’t</h2>
+        <p class="lead">Documents leave your PC only when you send them. Text recognition and AI processing run on your PC or on your network. This list shows which connections GetVaultPDF makes, when it makes them and what is sent.</p>
+      </div>
+
+      <div class="privacy-grid">
+        <figure class="dia-box">
+<svg class="dia" viewBox="0 0 560 844" role="img" aria-labelledby="dia-t dia-d">
+<title id="dia-t">What leaves your PC</title>
+<desc id="dia-d">Diagram. In the middle your PC: documents, file names and contents, text recognition, AI assistant, speech recognition, personal profile, redacting and signing. Above it the internet with eight connections: update check at GitHub, model recommendation from this website, installer download from GitHub, license at Lemon Squeezy, speech recognition from Hugging Face, language models through Ollama, setting up AI Image at Hugging Face and GitHub, and the image model recommendation from this website. There the provider technically sees your IP address. Never included are documents, file names, contents and usage data. Below it your own servers and devices with AI server, Paperless-ngx, phone via LocalSend and email program, only if you set them up and send.</desc>
+<rect class="bg" x="0.75" y="0.75" width="558.5" height="842.5" rx="22"/>
+<rect class="zone-net-r" x="16" y="30" width="528" height="270" rx="20"/>
+<rect class="zl-bg" x="36" y="18" width="78" height="24"/><text class="zl" x="46" y="35">Internet</text>
+<rect class="chip-r" x="32" y="52" width="240" height="52" rx="12"/><circle class="dot-once" cx="54" cy="78" r="7"/><text class="chip-t" x="72" y="75">GitHub</text><text class="chip-s" x="72" y="93">Update check at every start</text>
+<rect class="chip-r" x="288" y="52" width="240" height="52" rx="12"/><circle class="dot-once" cx="310" cy="78" r="7"/><text class="chip-t" x="328" y="75">This website</text><text class="chip-s" x="328" y="93">Model recommendation at start</text>
+<rect class="chip-r" x="32" y="112" width="240" height="52" rx="12"/><circle class="dot-once" cx="54" cy="138" r="7"/><text class="chip-t" x="72" y="135">GitHub</text><text class="chip-s" x="72" y="153">Installer, when you install</text>
+<rect class="chip-r" x="288" y="112" width="240" height="52" rx="12"/><circle class="dot-once" cx="310" cy="138" r="7"/><text class="chip-t" x="328" y="135">Lemon Squeezy</text><text class="chip-s" x="328" y="153">License, once</text>
+<rect class="chip-r" x="32" y="172" width="240" height="52" rx="12"/><circle class="dot-once" cx="54" cy="198" r="7"/><text class="chip-t" x="72" y="195">Hugging Face</text><text class="chip-s" x="72" y="213">Speech recognition, once</text>
+<rect class="chip-r" x="288" y="172" width="240" height="52" rx="12"/><circle class="dot-once" cx="310" cy="198" r="7"/><text class="chip-t" x="328" y="195">Ollama</text><text class="chip-s" x="328" y="213">Language model, when you load</text>
+<rect class="chip-r" x="32" y="232" width="240" height="52" rx="12"/><circle class="dot-once" cx="54" cy="258" r="7"/><text class="chip-t" x="72" y="255">Hugging Face, GitHub</text><text class="chip-s" x="72" y="273">AI Image, if you set it up</text>
+<rect class="chip-r" x="288" y="232" width="240" height="52" rx="12"/><circle class="dot-once" cx="310" cy="258" r="7"/><text class="chip-t" x="328" y="255">This website</text><text class="chip-s" x="328" y="273">Image model recommendation</text>
+<circle class="stop-c" cx="50" cy="346" r="14"/><path class="stop-x" d="M44 340l12 12M56 340l-12 12"/>
+<text class="nie-t" x="74" y="336">Never included:</text><text class="nie-s" x="74" y="354">Documents, file names,</text><text class="nie-s" x="74" y="371">contents, usage data</text>
+<line class="ar-net" x1="300" y1="386" x2="300" y2="317"/><polygon class="ar-net-h" points="294,318 300,306 306,318"/>
+<line class="ar-net" x1="336" y1="386" x2="336" y2="317"/><polygon class="ar-net-h" points="330,318 336,306 342,318"/>
+<line class="ar-net" x1="372" y1="386" x2="372" y2="317"/><polygon class="ar-net-h" points="366,318 372,306 378,318"/>
+<text class="ip-t" x="396" y="342">The provider</text><text class="ip-t" x="396" y="359">technically sees</text><text class="ip-t" x="396" y="376">your IP address</text>
+<rect class="zone-pc-glow" x="16" y="390" width="528" height="206" rx="20"/>
+<rect class="zone-pc-r" x="16" y="390" width="528" height="206" rx="20"/>
+<rect class="zl-bg" x="36" y="378" width="80" height="24"/><text class="zl zl-pc" x="46" y="395">Your PC</text>
+<circle class="tick-c" cx="44" cy="444" r="9"/><path class="tick-p" d="M39.8 444.4l3 3 5.6-6.2"/><text class="pc-item" x="62" y="449">Documents, file names, contents</text>
+<circle class="tick-c" cx="312" cy="444" r="9"/><path class="tick-p" d="M307.8 444.4l3 3 5.6-6.2"/><text class="pc-item" x="330" y="449">Speech recognition</text>
+<circle class="tick-c" cx="44" cy="494" r="9"/><path class="tick-p" d="M39.8 494.4l3 3 5.6-6.2"/><text class="pc-item" x="62" y="499">Text recognition</text>
+<circle class="tick-c" cx="312" cy="494" r="9"/><path class="tick-p" d="M307.8 494.4l3 3 5.6-6.2"/><text class="pc-item" x="330" y="499">Personal profile</text>
+<circle class="tick-c" cx="44" cy="544" r="9"/><path class="tick-p" d="M39.8 544.4l3 3 5.6-6.2"/><text class="pc-item" x="62" y="549">AI assistant</text>
+<circle class="tick-c" cx="312" cy="544" r="9"/><path class="tick-p" d="M307.8 544.4l3 3 5.6-6.2"/><text class="pc-item" x="330" y="549">Redacting, signing</text>
+<line class="ar-lan" x1="100" y1="653" x2="100" y2="613"/><polygon class="ar-lan-h" points="94,614 100,602 106,614"/><polygon class="ar-lan-h" points="94,652 100,664 106,652"/>
+<line class="ar-lan" x1="460" y1="653" x2="460" y2="613"/><polygon class="ar-lan-h" points="454,614 460,602 466,614"/><polygon class="ar-lan-h" points="454,652 460,664 466,652"/>
+<text class="band-t" x="280" y="644" text-anchor="middle">Only when you send or set it up</text>
+<rect class="zone-lan-r" x="16" y="680" width="528" height="148" rx="20"/>
+<rect class="zl-bg" x="36" y="668" width="372" height="24"/><text class="zl" x="46" y="685">Your own servers and devices, only if you set them up</text>
+<rect class="chip-r" x="32" y="704" width="240" height="52" rx="12"/><circle class="dot-lan" cx="54" cy="730" r="7"/><text class="chip-t" x="72" y="727">AI server</text><text class="chip-s" x="72" y="745">local addresses only</text>
+<rect class="chip-r" x="288" y="704" width="240" height="52" rx="12"/><circle class="dot-lan" cx="310" cy="730" r="7"/><text class="chip-t" x="328" y="727">Paperless-ngx</text><text class="chip-s" x="328" y="745">when you send to it</text>
+<rect class="chip-r" x="32" y="764" width="240" height="52" rx="12"/><circle class="dot-lan" cx="54" cy="790" r="7"/><text class="chip-t" x="72" y="787">Phone via LocalSend</text><text class="chip-s" x="72" y="805">direct and encrypted</text>
+<rect class="chip-r" x="288" y="764" width="240" height="52" rx="12"/><circle class="dot-lan" cx="310" cy="790" r="7"/><text class="chip-t" x="328" y="787">Email program</text><text class="chip-s" x="328" y="805">GetVaultPDF sends nothing</text>
+</svg>
+          <figcaption class="dia-cap">Simplified view; the details are in the list.</figcaption>
+        </figure>
+        <div class="conns">
+          <div class="conn-group">
+            <h3>Connections to the internet</h3>
+            <ul class="conn-list">
+              <li><strong>Update check at startup: program name and version, sent to GitHub</strong><span>Automatic at every start. You can turn it off under Settings › General (“Check for updates at startup”, on by default).</span></li>
+              <li><strong>Model recommendation from this website</strong><span>GetVaultPDF fetches a small file with recommended language models, automatically at startup and when you open Settings › AI. It uses the same switch as the update check.</span></li>
+              <li><strong>Installer download from GitHub</strong><span>Only when you choose “Install Now”. Before installing, GetVaultPDF checks the installer against the checksum that GitHub gives for the file.</span></li>
+              <li><strong>License activation with Lemon Squeezy</strong><span>Once: license key and a random device name, not your computer or user name. After that, GetVaultPDF checks the license on your PC only.</span></li>
+              <li><strong>Speech recognition from Hugging Face</strong><span>Once, the first time you click the microphone. The program name and version and the names of the downloaded model files are sent, no recordings and no documents. GetVaultPDF checks the size and checksum of every file and then recognizes speech without the internet.</span></li>
+              <li><strong>Language models through Ollama</strong><span>When you download or update a language model, Ollama downloads it.</span></li>
+              <li><strong>Setting up AI Image: Hugging Face and GitHub</strong><span>Only if you set up AI Image: GetVaultPDF downloads the image model with your own account and read token from Hugging Face and the image engine from GitHub. If you do not set up AI Image, these connections do not happen.</span></li>
+              <li><strong>Image model recommendation from this website</strong><span>Like the model recommendation, also for the image model: automatically at startup, with the same switch as the update check.</span></li>
+            </ul>
+            <p class="fine">For each of these connections, the provider technically sees your IP address.</p>
+            <p class="never-note"><svg class="icon"><use href="#i-x"/></svg><span>None of these connections carries documents, file names, contents or usage data, and there is no tracking.</span></p>
+          </div>
+          <div class="conn-group">
+            <h3>Your own servers and devices, only if you set them up</h3>
+            <ul class="conn-list">
+              <li><strong>AI server on your PC or on your local network</strong><span>Ollama, Strata or a server with an OpenAI-compatible interface. “OpenAI-compatible” only names the format of the interface; the data goes to the server you enter, not to OpenAI.</span></li>
+              <li><strong>Your own Paperless-ngx server</strong><span>Document, title, tags and access token go there when you send. The server is where you set it up, on your own network or on the internet; in that case your documents go there.</span></li>
+              <li><strong>Phone and computer on the same network, via LocalSend</strong><span>While GetVaultPDF is running and receiving is turned on, your PC is visible to devices running the LocalSend app, with its computer name and operating system. Files go directly and encrypted from device to device. GetVaultPDF asks you before every transfer it receives. You can turn receiving off under Settings › LocalSend with “Receive files from nearby devices”.</span></li>
+              <li><strong>Email program</strong><span>“Send by Email” hands the document to your own email program. GetVaultPDF itself sends nothing.</span></li>
+            </ul>
+          </div>
+          <div class="conn-group">
+            <h3>No connection needed</h3>
+            <p class="conn-text">These work without any connection: checking digital signatures (no lookup at certification authorities), converting emails and web pages (no images from the internet, no scripts), text recognition, speech recognition after the one-time download and the license check after activation. GetVaultPDF collects no usage data and has no tracking.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="notes">
+        <div>
+          <h3>Hidden instructions don’t get through</h3>
+          <p>For emails and web pages, the AI only receives what is visible in the document. Invisible text, such as instructions disguised in an email, never reaches the model.</p>
+        </div>
+        <div>
+          <h3>No tracking through remote images</h3>
+          <p>When opening emails, GetVaultPDF doesn’t load any images from the internet. A sender can’t tell from that that you opened the message.</p>
+        </div>
+        <div>
+          <h3>AI only on your PC or your own network</h3>
+          <p>For the AI, GetVaultPDF only connects to addresses on your PC, on your local network and in VPNs such as Tailscale. It refuses internet addresses, even disguised ones, and it hides and refuses Ollama’s cloud models before any text is sent. No exception can be configured. If a server on your network itself forwards to a cloud service, GetVaultPDF cannot tell.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" aria-label="More about GetVaultPDF">
+    <div class="container">
+      <div class="final">
+        <div>
+          <h2>Try local AI</h2>
+          <p>Try GetVaultPDF free for 14&nbsp;days, no registration required.</p>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/gerritpetersenconsulting/GetVaultPDF/releases/latest/download/GetVaultPDF_Setup_en.msi"><svg class="icon"><use href="#i-download"/></svg>Try for free</a>
+          <a class="btn btn-quiet" href="index.html#pricing"><svg class="icon"><use href="#i-cart"/></svg>Buy from €29</a>
+        </div>
+      </div>
+      <h2 class="more-title">More about GetVaultPDF</h2>
+      <div class="topics ways">
+        <a class="topic-card" href="ai-agent.html"><strong>AI Agent and Assistant</strong><span>Questions about the document, filling in forms, revising paragraphs and creating images</span></a>
+        <a class="topic-card" href="features.html"><strong>PDF tools and workflows</strong><span>Editing, forms, signing, redacting, comparing, scanning and sharing</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="container foot-grid">
+    <nav class="topics-nav" aria-label="Guides"><a href="install.html">Installation</a><a href="ai-pdf-assistant.html">AI assistant</a><a href="redact-pdf.html">Redact PDF</a><a href="fill-pdf-forms.html">Fill in PDF forms</a><a href="compare-pdf.html">Compare PDFs</a></nav>
+    <nav class="legal" aria-label="Legal">
+      <a href="imprint.html">Imprint</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="license.html">License Terms</a>
+      <a href="mailto:gerritpetersen@gmx.de">Support</a>
+      <a href="../modelle.html" lang="de" hreflang="de">Deutsch</a>
+    </nav>
+    <p class="colophon">
+      <span>© 2026 Gerrit Petersen</span>
+      <span>This site uses no cookies and no tracking.</span>
+      <span>Trademarks mentioned belong to their respective owners.</span>
+    </p>
+  </div>
+</footer>
+
+<script src="../site.js?v=1.5"></script>
+</body>
+</html>
